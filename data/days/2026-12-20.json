@@ -8,21 +8,20 @@
    "id": "c-astra",
    "vendor": "OpenAI",
    "date": "2026-12-11",
-   "title": "GPT-6.3 Astra：能直接听、看视频，一次最长干 24 小时",
-   "flow": [
-    "上传录音或录屏",
-    "它直接理解声音和画面",
-    "给出结论"
+   "title": "GPT-6.3 Astra：能直接听懂声音、看懂视频，还能连续干好几个小时",
+   "what": "OpenAI 的新旗舰模型。最大的变化是它不再需要先把录音转成文字、把视频切成截图，而是直接理解声音和动作。另一个新东西叫「持续模式」：给它一个目标，它自己反复试、反复改，不用你盯着。",
+   "steps": [
+    "在 ChatGPT 里选 GPT-6.3 Astra，直接上传录音或视频，让它分析",
+    "做代码或作品：在 Codex 里打开「持续模式」（模型选择器旁边的按钮），给一个目标让它自己迭代",
+    "开发者：API 模型名 gpt-6.3-astra，音频和视频可直接传入"
    ],
-   "lines": [
-    "OpenAI 发布新旗舰 GPT-6.3 Astra，首次能直接理解音频和视频，而不是先转成文字或截图。",
-    "新增「持续模式」：API 里给它一个目标，单次最长连续工作 24 小时，自己调用工具、检查结果、换思路。",
-    "订阅用量是上一代的 3 倍，API 速度提升 25%，价格不变（每百万 token 输入 8 美元、输出 40 美元，来自媒体报道）。"
-   ],
+   "who": "ChatGPT 的 Plus、Pro、Business、Edu、Enterprise 用户都能用，用量是上一代的 3 倍；API 价格不变，每百万 token 输入 8 美元、输出 40 美元。",
+   "vs": "官方举例：给它一段网球对拉的视频，它能结合画面和击球声音，推算出球的三维轨迹和过网高度。官方称在编程评测 Terminal-Bench 4.1 上超过 Claude Fable 5.2 和 Gemini 4 Neon，单个任务成本约为 Fable 的十分之一。",
+   "caveat": "持续模式目前在 Codex 和 API 里，官方说可连续工作数小时，有时超过一天。评测数字是厂商自己的测试，不等于你实际用起来的结果。",
    "srcs": [
     {
-     "label": "OpenAI 更新日志",
-     "url": "https://openai.com/products/release-notes/?category=codex"
+     "label": "OpenAI 官方公告",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
     },
     {
      "label": "9to5Mac 报道",
@@ -34,25 +33,20 @@
    "id": "c-skydive",
    "vendor": "OpenAI",
    "date": "2026-12-14",
-   "title": "Skydive：对着电脑说话，它替你点鼠标",
-   "flow": [
-    "你开口说话",
-    "它看着屏幕",
-    "自己点击、输入"
+   "title": "Skydive：对着电脑说话，它替你点鼠标、打字",
+   "what": "ChatGPT 桌面版的新功能。你开口说话，它直接看着你的屏幕，自己点击、输入、拖动，把语音和电脑操作合在一起，延迟很低。",
+   "steps": [
+    "在 ChatGPT 桌面版里打开 Skydive",
+    "直接说想做的事，比如回邮件、画一张流程图",
+    "发付款这类重要操作时，它会先过一道安全检查再执行"
    ],
-   "lines": [
-    "ChatGPT 桌面版新增 Skydive，用语音控制整台电脑，会看屏幕、点击、打字。",
-    "官方称比 ChatGPT 现有的电脑操作快 10 倍以上；演示里能写邮件、画图，还能分辨背景闲聊和真正的指令。",
-    "目前只有 macOS 的 Pro 用户可用，欧洲经济区、英国等地区暂不开放；Windows 版官方说会跟进。"
-   ],
+   "who": "只有 Pro 用户、macOS 桌面版能用；欧洲经济区、英国等地区暂不开放，Windows 版官方说会跟进。",
+   "vs": "官方称比 ChatGPT 现有的语音功能快 17 倍；最快模式下每分钟能点击约 300 次。现场演示里它玩了数字游戏、写了邮件、画了示意图。",
+   "caveat": "很耗额度：100 美元档每周大约只能用 5 小时，500 美元档约 25 小时，所以更适合短时间集中使用。安全方面是两层检查：先实时监测模型内部有没有异常，再交给第二个推理系统复核。",
    "srcs": [
     {
      "label": "TechCrunch 报道",
      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-    },
-    {
-     "label": "Yahoo Tech 报道",
-     "url": "https://tech.yahoo.com/ai/chatgpt/breaking-news/article/openais-skydive-feature-lets-chatgpt-control-your-computer-with-voice-commands-161552397.html"
     }
    ]
   },
@@ -60,25 +54,21 @@
    "id": "c-gemini",
    "vendor": "Google",
    "date": "2026-12-14",
-   "title": "Gemini 新智能体：一段对话里替你办日常杂事",
-   "flow": [
-    "在 Agent 标签交代任务",
-    "它连邮箱、日历、网盘",
-    "付款发信前让你确认"
+   "title": "Gemini 新智能体：一段对话里替你办杂事；Gemini Live 能边看边办",
+   "what": "Google 把 Gemini 做成会主动办事的助手。新的 Agent 标签页里，所有事在同一段对话里连续进行：每天早上给你一份要点，白天只在有必要时提醒你，比如未付的账单、撞车的日程、需要回复的紧急邮件。",
+   "steps": [
+    "打开 Gemini 应用，从左侧菜单选「Agent」标签",
+    "交代任务：整理日程、在 Gmail 里写好回复草稿、比价、盯价格、代购、打电话问商家",
+    "中途可以在「Activity」里看进度或接手；发信、付款会请你语音或一键确认",
+    "Gemini Live：点 Live 图标，打开摄像头或共享屏幕，说完可以挂掉，它在后台继续做，完成后通知你"
    ],
-   "lines": [
-    "Gemini 应用新增 Agent 标签页，所有任务在同一段连续对话里完成，会记住之前聊过的内容。",
-    "能替你给商家打电话问库存和报价、盯价格、代购，也会主动提醒紧急邮件和日程冲突。",
-    "发信和付款前会请你语音或一键确认。免费，但只在美国、加拿大、澳大利亚、韩国开放；12 月 18 日又发布了更快更便宜的 Gemini Helium。"
-   ],
+   "who": "Agent 标签免费，目前只在美国、加拿大、澳大利亚、韩国可用，明年初扩展到更多国家；打电话只在美、加、澳、新西兰，付款只在美国。升级后的 Gemini Live 在安卓和 iOS 上免费，支持 70 多种语言，范围更广（不含英国和欧洲经济区）。",
+   "vs": "以前是一问一答。现在能跨 Gmail、日历、网盘和网页持续办事；遇到需要登录的网站，经你同意后可通过 Google 密码管理器代为登录，而不暴露密码。",
+   "caveat": "你能不能用，取决于所在地区和账号。",
    "srcs": [
     {
      "label": "Google 官方博客",
      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
-    },
-    {
-     "label": "Gemini 更新日志",
-     "url": "https://gemini.google/release-notes/"
     }
    ]
   },
@@ -86,17 +76,16 @@
    "id": "c-claude",
    "vendor": "Anthropic",
    "date": "2026-12-17",
-   "title": "Claude：口述写作、实时翻译、Outlook 正式可用",
-   "flow": [
-    "桌面端说话代替打字",
-    "手机上实时翻译对话",
-    "邮箱里直接让它起草"
+   "title": "Claude：口述写作、手机实时翻译、Outlook 正式可用",
+   "what": "三个更新：桌面版新增口述写作（quick write），手机版新增实时翻译（测试版），Outlook 里的 Claude 对所有付费方案正式开放。",
+   "steps": [
+    "桌面版：在大多数应用和网页的输入框里，用说话代替打字来写和改文字",
+    "手机版：开启实时翻译，Claude 会为对话双方朗读译文",
+    "邮箱：在 Outlook 里用 Claude 起草回复、整理收件箱"
    ],
-   "lines": [
-    "桌面版新增「quick write」：在大多数应用和网页里用说话来写、改文字；免费和个人付费方案可用，团队版和企业版没有。",
-    "手机版新增实时翻译（测试版），为对话双方朗读译文，需要付费方案；官方提醒重要内容要自己核对。",
-    "12 月 16 日，Claude for Outlook 对所有付费方案正式开放，Word 增加修订标记能力，PowerPoint 做幻灯片更快。"
-   ],
+   "who": "口述写作：免费和个人付费方案可用，团队版、企业版没有；实时翻译：需要付费方案；Outlook：所有付费方案。",
+   "vs": "同一周，Word 增加了修订标记能力，PowerPoint 做幻灯片更快（12 月 16 日）。",
+   "caveat": "官方提醒，重要内容的译文要自己核对。（说明：这是 Anthropic 自家产品，本站文字由 Claude 撰写，请以官方说明为准。）",
    "srcs": [
     {
      "label": "PYMNTS 报道",
@@ -112,18 +101,21 @@
    "id": "c-deepseek",
    "vendor": "DeepSeek",
    "date": "2026-12-14",
-   "title": "DeepSeek V4.1-Flash-1214：开源，会操作桌面，工具并行调用",
-   "flow": [
-    "下达多步任务",
-    "多个工具同时调用",
-    "直接操作桌面软件"
+   "title": "DeepSeek V4.1-Flash-1214：开源，能自己操作电脑",
+   "what": "DeepSeek 把开源模型 V4.1-Flash 更新到 12 月 14 日版本。重点是做事更快更省事：能同时调用多个工具，并且能像人一样操作桌面软件，官方还配了「电脑操作」使用指南。",
+   "steps": [
+    "网页版和 App 已经是新版，直接用",
+    "开发者：API 里继续用 deepseek-flash，调用方式和价格不变",
+    "想自己部署：模型已放到 Hugging Face 和魔搭（ModelScope）"
    ],
-   "lines": [
-    "DeepSeek 把开源模型 V4.1-Flash 更新到 12 月 14 日版本，MIT 许可，网页、App 和 API 同步上线。",
-    "重点是让 AI 助手更快：能同时调用多个工具，也能像人一样操作桌面软件。",
-    "API 名称不变，旧调用自动用上新版；非高峰价格每百万 token 输入 0.15 美元、输出 0.60 美元。"
-   ],
+   "who": "网页和 App 可直接使用；API 按量计费，采用峰谷定价，闲时价格是高峰的一半；MIT 许可，可自由商用和部署。",
+   "vs": "官方称在编程和长任务评测上，速度与效果同时提升，整体可与体积大几倍的开源模型相比，但与顶级闭源模型仍有差距。",
+   "caveat": "「电脑操作」需要自己按指南配置；评测是官方自测。",
    "srcs": [
+    {
+     "label": "DeepSeek 官方新闻页",
+     "url": "https://api-docs.deepseek.com/news/news261214/"
+    },
     {
      "label": "VentureBeat 报道",
      "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
@@ -134,17 +126,17 @@
    "id": "c-muse",
    "vendor": "Meta",
    "date": "2026-12-16",
-   "title": "Muse Video 2：一句话生成 30 秒带声音的视频",
-   "flow": [
-    "写一句话或给参考图",
-    "生成带同步音频的片段",
-    "延长或拼成多镜头"
+   "title": "Muse Video 2：一句话生成 30 秒带声音的视频，还能只改某一秒",
+   "what": "Meta 发布新的视频和图像模型。视频单段最长 30 秒，声音与画面同步；一个需求还能被拆成多个场景，自动拼成长视频。",
+   "steps": [
+    "在 Meta 的 Muse 里描述想做的内容，或先给一张图定风格",
+    "延长已有片段：新片段会延续原来的动作、光线和声音",
+    "编辑时选中某个关键帧，说「这里光线暖一点」，只改那一刻",
+    "做好后直接分享到 Instagram、WhatsApp、Messenger 等"
    ],
-   "lines": [
-    "Meta 发布 Muse Video 2 和 Muse Image 2：视频单段最长 30 秒，声音与画面同步，可延长、拼接多个场景。",
-    "视频可以指定某个时间点修改画面；产物带不可见水印，标明由 AI 生成。API 价格：视频每秒 0.08 美元，图片每张 0.01 美元。",
-    "它在 LMArena 视频生成榜排第一（见榜单）；Meta 没说明各应用、各地区的开放范围。"
-   ],
+   "who": "Muse 和 Meta AI 里已上线，Instagram、Edits、WhatsApp、Messenger 陆续接入，开发者可通过 Meta Model API 使用（媒体报道的价格：视频每秒 0.08 美元）。各地区开放情况官方没有逐一说明。",
+   "vs": "上一代主要是短片段。现在有同步声音、能延长、能多镜头拼接；产物带不可见水印 Content Seal，用来标明是 AI 生成。它在 LMArena 视频生成榜排第一。",
+   "caveat": "水印肉眼看不到，在别的平台上不一定能被识别。",
    "srcs": [
     {
      "label": "Meta 官方公告",
@@ -197,7 +189,7 @@
     "工作"
    ],
    "tier": "先观望",
-   "impact": "语音控制整台电脑很快，但目前只有 Mac 的 Pro 用户能用。有评论称它以智能水平、额度和系统权限为代价：30 分钟用掉约一成多的周额度，还出现过误关远程软件进程。",
+   "impact": "语音控制整台电脑很快，但只有 Mac 的 Pro 用户能用，而且很耗额度：100 美元档每周约 5 小时。更适合短时间集中使用，不适合当日常工具。",
    "action": "先不开通。等 Windows 版或更低档位开放，再看实际额度消耗。"
   },
   {
@@ -217,9 +209,9 @@
     "生活",
     "大环境"
    ],
-   "tier": "不用管",
-   "impact": "替你打电话、比价、购物的 AI 助手已经上线，但目前只在美、加、澳、韩开放，国内暂时用不了。",
-   "action": "不用做什么，留意它何时扩展到更多地区。"
+   "tier": "先观望",
+   "impact": "代你打电话、比价、购物的 AI 助手已经上线，但 Agent 标签目前只在美、加、澳、韩开放；升级后的 Gemini Live 范围广得多，能不能用取决于你的地区和账号。",
+   "action": "先不用做什么。如果你本来就在用 Gemini，打开 Live，试一次「拿起一件东西，让它帮你整理成清单」。"
   },
   {
    "id": "i-muse",
@@ -239,27 +231,31 @@
    "author": "数字生命卡兹克",
    "date": "2026-12-12",
    "title": "实测 GPT-6.3 Astra，这次我真的眩晕瘫坐了",
-   "summary": "作者通宵实测后认为这是他用过最均衡的模型，3D 视觉能力尤其突出，并自费升级了最高档订阅。属个人观点，案例为作者自测。",
    "url": "https://cj.sina.com.cn/articles/view/5700099573/153c09df501901mpmx",
-   "card": "c-astra"
-  },
-  {
-   "id": "b-kzk-1216",
-   "author": "数字生命卡兹克",
-   "date": "2026-12-16",
-   "title": "分享 5 种 GPT-6.3 Astra 的多模态神级玩法",
-   "summary": "汇总网友用音视频理解做的各种玩法，比如从视频推断人物在看什么，把吉他演奏视频整理成带指法的谱。案例多为网友自述，未经独立验证。",
-   "url": "https://cj.sina.com.cn/articles/view/5700099573/153c09df501901mr10",
-   "card": "c-astra"
+   "card": "c-astra",
+   "points": [
+    "结论：通宵实测后，他认为这是自己用过最均衡的模型，没有明显短板，并自费升级到 500 美元档（个人观点）。",
+    "他最看重两个新能力：直接感知声音和视频，以及「持续模式」，后者可以像给员工派活一样，给 AI 一个期限。",
+    "实测一：让它在 Blender 里重建《清明上河图》。他开了持续模式，约 4 小时内它自己查资料、建模、渲染，还让多个子 Agent 专门挑「像 CG」的破绽，反复修改。",
+    "实测二：复刻《流浪地球 2》的太空电梯镜头，它自己找资料、画静帧，还配上了原声配乐。",
+    "成本：他说以上所有测试加起来，只用掉 500 美元档约 15% 的额度。",
+    "他的判断：当大模型能直接操作专业软件、交出可编辑的三维工程，很多单独的 AI 视频生成工具会失去意义。这是强烈的个人观点，案例都是作者自测，没有独立验证。"
+   ]
   },
   {
    "id": "b-sw-1213",
    "author": "Simon Willison",
    "date": "2026-12-13",
    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "summary": "他用 ChatGPT 和 Codex 里的 Ultra 模式做了视频和 3D 实验，认为这方面很强，并收集了一批网友的 3D 作品。",
    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "card": "c-astra"
+   "card": "c-astra",
+   "points": [
+    "他让 ChatGPT 做一段「最 AI 烂梗的视频」。30 秒成品是它自己写了约 1600 行 C++ 动画引擎，再加 Python、JavaScript，先生成 6 张参考图，再用代码做动画、合成旁白和配乐。",
+    "他让 Codex 改自己的即时战略小游戏，它加了一个街机模式并升级了画面；他还发现 Astra 做游戏时有明显的固定审美，很多人的作品长得很像。",
+    "让它用 Blender 做一段逼真的鸮鹦鹉视频：第一帧羽毛很漂亮，但视频里脸部动作和身体不协调，原因是它只建了镜头里会出现的部位。",
+    "他提醒一点：ChatGPT 的记忆功能悄悄把他以前聊过的内容放进了对话，他很不喜欢这一点。",
+    "他用 200 美元档，Astra 的 3 倍额度让他默认用 Ultra 模式也没超预算。文末收录了一批网友作品，比如用 Blender 复刻旧金山 Sutro 浴场。"
+   ]
   }
  ],
  "skipped": "编程工具（Claude Code、Cursor、Codex）本周只有常规版本更新，未单独收录；检索范围有限，可能有遗漏。"
