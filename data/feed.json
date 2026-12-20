@@ -1,0 +1,188 @@
+{
+ "generated_at": "2026-12-20T13:42:08+00:00",
+ "items": [
+  {
+   "src": "Codex",
+   "title": "rust-v0.180.0-alpha.10",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10",
+   "date": "2026-12-19 14:57"
+  },
+  {
+   "src": "Codex",
+   "title": "rust-v0.180.0-alpha.9",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9",
+   "date": "2026-12-19 06:34"
+  },
+  {
+   "src": "Codex",
+   "title": "0.180.0-alpha.8",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
+   "date": "2026-12-19 06:23"
+  },
+  {
+   "src": "Claude Code",
+   "title": "v2.1.353",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+   "date": "2026-12-19 04:34"
+  },
+  {
+   "src": "Meta",
+   "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+   "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+   "date": "2026-12-19 04:00"
+  },
+  {
+   "src": "Codex",
+   "title": "0.180.0-alpha.7",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
+   "date": "2026-12-19 01:40"
+  },
+  {
+   "src": "Google",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "date": "2026-12-19 00:00"
+  },
+  {
+   "src": "OpenAI",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "date": "2026-12-18 19:30"
+  },
+  {
+   "src": "Codex",
+   "title": "rust-v0.180.0-alpha.6",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.6",
+   "date": "2026-12-18 19:00"
+  },
+  {
+   "src": "OpenAI",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "date": "2026-12-18 16:00"
+  },
+  {
+   "src": "OpenAI",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "date": "2026-12-18 16:00"
+  },
+  {
+   "src": "Codex",
+   "title": "0.180.0-alpha.5",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
+   "date": "2026-12-18 12:24"
+  },
+  {
+   "src": "Codex",
+   "title": "0.180.0-alpha.4",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
+   "date": "2026-12-18 12:12"
+  },
+  {
+   "src": "OpenAI",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "date": "2026-12-18 08:00"
+  },
+  {
+   "src": "OpenAI",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "date": "2026-12-18 08:00"
+  },
+  {
+   "src": "OpenAI",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "date": "2026-12-18 08:00"
+  },
+  {
+   "src": "OpenAI",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "date": "2026-12-18 08:00"
+  },
+  {
+   "src": "Anthropic",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "date": "2026-12-18 08:00"
+  },
+  {
+   "src": "Codex",
+   "title": "0.179.0",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+   "date": "2026-12-18 06:54"
+  },
+  {
+   "src": "Codex",
+   "title": "0.180.0-alpha.3",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+   "date": "2026-12-18 05:45"
+  },
+  {
+   "src": "Codex",
+   "title": "0.179.0-alpha.5.2",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
+   "date": "2026-12-18 03:47"
+  },
+  {
+   "src": "Claude Code",
+   "title": "v2.1.352",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+   "date": "2026-12-18 02:35"
+  },
+  {
+   "src": "OpenAI",
+   "title": "Global post-election report",
+   "url": "https://openai.com/index/global-post-election-report",
+   "date": "2026-12-18 01:00"
+  },
+  {
+   "src": "Google",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "date": "2026-12-18 01:00"
+  },
+  {
+   "src": "Google",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "date": "2026-12-18 01:00"
+  },
+  {
+   "src": "Google",
+   "title": "What artists taught us about creative tools in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "date": "2026-12-17 22:00"
+  },
+  {
+   "src": "OpenAI",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "date": "2026-12-17 08:00"
+  },
+  {
+   "src": "Anthropic",
+   "title": "Introducing Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "date": "2026-12-17 08:00"
+  },
+  {
+   "src": "Claude Code",
+   "title": "v2.1.351",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+   "date": "2026-12-17 07:15"
+  },
+  {
+   "src": "Claude Code",
+   "title": "v2.1.350",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+   "date": "2026-12-17 03:45"
+  }
+ ],
+ "failed": [
+  "DeepSeek"
+ ]
+}

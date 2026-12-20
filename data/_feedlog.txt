@@ -1,0 +1,9 @@
+OpenAI https://openai.com/news/rss.xml: 1481 条，最新 2026-12-18 11:30:00+00:00
+Google https://blog.google/technology/ai/rss/: 20 条，最新 2026-12-18 16:00:00+00:00
+Anthropic https://www.anthropic.com/news/rss.xml: 失败 HTTPError HTTP Error 404: Not Found
+Anthropic https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml: 298 条，最新 2026-12-18 00:00:00+00:00
+Meta https://about.fb.com/news/feed/: 10 条，最新 2026-12-18 20:00:47+00:00
+DeepSeek https://api-docs.deepseek.com/news/rss.xml: 失败 HTTPError HTTP Error 404: Not Found
+DeepSeek https://api-docs.deepseek.com/news/atom.xml: 失败 HTTPError HTTP Error 404: Not Found
+Claude Code https://github.com/anthropics/claude-code/releases.atom: 10 条，最新 2026-12-18 20:34:55+00:00
+Codex https://github.com/openai/codex/releases.atom: 10 条，最新 2026-12-19 06:57:06+00:00
