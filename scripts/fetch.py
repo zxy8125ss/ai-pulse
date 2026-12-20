@@ -9,6 +9,7 @@ ARENAS = [
     ("video", "视频生成", "text_to_video", "overall", 5),
 ]
 log = []
+os.makedirs("data", exist_ok=True)
 
 def rows(config, split, where):
     q = urllib.parse.urlencode({"dataset": DS, "config": config, "split": split, "where": where, "offset": 0, "length": 100})
