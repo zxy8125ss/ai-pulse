@@ -32,3 +32,5 @@ probe video 2026-12-05: 0
 probe video 2026-12-04: 0
 probe video 2026-12-03: 0
 probe video 2026-12-02: 0
+DIAG text_style_control: n=0 dates=[]
+DIAG text: n=0 dates=[]
