@@ -47,14 +47,19 @@ for name, urls, flt in SOURCES:
         except Exception as ex:
             log.append(f"{name} {u}: 失败 {type(ex).__name__} {str(ex)[:80]}")
     if not got: failed.append(name); continue
-    for title, link, d in got:
+    gh = "github.com" in urls[0]
+    kept = 0
+    for title, link, d in sorted(got, key=lambda x: x[2], reverse=True):
         if flt and not re.search(flt, title, re.I): continue
-        if now - d <= dt.timedelta(days=4):
+        if gh and re.search(r"alpha|beta|\brc\b|nightly|preview", title, re.I): continue
+        if gh: title = f"{name} {title}"
+        if now - d <= dt.timedelta(days=4) and kept < (2 if gh else 6):
+            kept += 1
             items.append({"src": name, "title": title[:140], "url": link, "date": d.astimezone(dt.timezone(dt.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")})
 # DeepSeek 没有订阅源：官方新闻页的网址以 newsYYMMDD 命名，逐日探测
 tz8 = dt.timezone(dt.timedelta(hours=8))
 n = 0
-for k in range(0, 6):
+for k in range(0, 8):
     d = (now.astimezone(tz8) - dt.timedelta(days=k)).date()
     u = f"https://api-docs.deepseek.com/news/news{d.strftime('%y%m%d')}"
     try:
@@ -62,10 +67,11 @@ for k in range(0, 6):
             t = r.read().decode("utf-8", "ignore")
         title = next((l.lstrip("# ").strip() for l in t.splitlines() if l.startswith("#")), "")
         if title:
-            items.append({"src": "DeepSeek", "title": title[:140], "url": u, "date": d.isoformat()}); n += 1
+            n += 1; log.append(f"DeepSeek 找到 {d} {title[:50]}")
+            if k <= 4: items.append({"src": "DeepSeek", "title": title[:140], "url": u, "date": d.isoformat()})
     except Exception as ex:
         if "404" not in str(ex): log.append(f"DeepSeek {u}: 失败 {type(ex).__name__} {str(ex)[:60]}")
-log.append(f"DeepSeek 新闻页探测：近 6 天 {n} 条")
+log.append(f"DeepSeek 新闻页探测：近 8 天 {n} 条")
 items.sort(key=lambda x: x["date"], reverse=True)
 os.makedirs("data", exist_ok=True)
 json.dump({"generated_at": now.isoformat(timespec="seconds"), "items": items[:30], "failed": failed}, open("data/feed.json", "w"), ensure_ascii=False, indent=1)
