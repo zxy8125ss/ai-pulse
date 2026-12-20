@@ -22,20 +22,21 @@ def rows(config, split, where):
     return None
 
 def score(r):
-    return r.get("rating", r.get("score"))
+    return r.get("rating") if r.get("rating") is not None else r.get("score")
 
 old = {}
 if os.path.exists("data/latest.json"):
     old = {a["key"]: a for a in json.load(open("data/latest.json")).get("arenas", [])}
 
+import traceback
 out = []
-for key, label, config, cat, n in ARENAS:
+def run(key, label, config, cat, n):
     cur = rows(config, "latest", f"\"category\"='{cat}'")
     if not cur:
         if key in old:
             a = dict(old[key]); a["stale"] = True; out.append(a)
         log.append(f"{key}: no data")
-        continue
+        return
     cur.sort(key=lambda r: r["rank"])
     date = max(r["leaderboard_publish_date"] for r in cur)
     prev, prev_date = None, None
@@ -49,14 +50,20 @@ for key, label, config, cat, n in ARENAS:
     top = []
     for r in cur[:n]:
         item = {"rank": r["rank"], "model": r["model_name"], "org": r.get("organization"),
-                "score": round(score(r), 1), "lo": round(r.get("rating_lower", r.get("score_ci_lower", 0)), 1),
-                "hi": round(r.get("rating_upper", r.get("score_ci_upper", 0)), 1), "votes": r.get("vote_count", r.get("session_count"))}
+                "score": round(score(r) or 0, 1), "lo": round(r.get("rating_lower") or r.get("score_ci_lower") or 0, 1),
+                "hi": round(r.get("rating_upper") or r.get("score_ci_upper") or 0, 1), "votes": r.get("vote_count", r.get("session_count"))}
         if prev is not None:
             q = prev.get(r["model_name"])
             if q: item["d_rank"] = q["rank"] - r["rank"]; item["d_score"] = round(score(r) - score(q), 1)
             else: item["new"] = True
         top.append(item)
     out.append({"key": key, "label": label, "config": config, "category": cat, "date": date, "prev_date": prev_date, "rows": top})
+
+for a in ARENAS:
+    try:
+        run(*a)
+    except Exception:
+        log.append(a[0] + " ERROR " + traceback.format_exc()[-600:])
 
 if out:
     data = {"generated_at": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z",
