@@ -78,3 +78,13 @@ if out:
             "attribution": "LMArena Leaderboard Dataset (CC BY 4.0)", "arenas": out}
     json.dump(data, open("data/latest.json", "w"), ensure_ascii=False, indent=1)
 open("data/_log.txt", "w").write("\n".join(log) or "ok")
+# --- temporary diagnostics
+try:
+    d = []
+    for cfg in ("text_style_control", "text"):
+        p = rows(cfg, "full", "\"category\"='overall' AND \"leaderboard_publish_date\">='2026-11-25' AND \"leaderboard_publish_date\"<='2026-12-14'")
+        ds = sorted({r["leaderboard_publish_date"] for r in (p or [])})
+        d.append(f"DIAG {cfg}: n={len(p or [])} dates={ds}")
+    open("data/_log.txt", "a").write("\n" + "\n".join(d))
+except Exception:
+    open("data/_log.txt", "a").write("\nDIAG ERROR " + traceback.format_exc()[-400:])
