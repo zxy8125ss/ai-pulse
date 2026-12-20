@@ -1,0 +1,58 @@
+import json, re, os, time, urllib.request, datetime as dt
+from email.utils import parsedate_to_datetime
+import xml.etree.ElementTree as ET
+UA = {"User-Agent": "Mozilla/5.0 (compatible; ai-pulse-bot; +https://github.com/zxy8125ss/ai-pulse)"}
+SOURCES = [  # name, [候选地址], 标题过滤
+    ("OpenAI", ["https://openai.com/news/rss.xml"], None),
+    ("Google", ["https://blog.google/technology/ai/rss/", "https://blog.google/products/gemini/rss/"], None),
+    ("Anthropic", ["https://www.anthropic.com/news/rss.xml", "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml"], None),
+    ("Meta", ["https://about.fb.com/news/feed/"], r"\bAI\b|Muse|Llama|model|assistant"),
+    ("DeepSeek", ["https://api-docs.deepseek.com/news/rss.xml", "https://api-docs.deepseek.com/news/atom.xml"], None),
+    ("Claude Code", ["https://github.com/anthropics/claude-code/releases.atom"], None),
+    ("Codex", ["https://github.com/openai/codex/releases.atom"], None),
+]
+log, items, failed = [], [], []
+now = dt.datetime.now(dt.timezone.utc)
+
+def parse_date(s):
+    s = (s or "").strip()
+    try: d = parsedate_to_datetime(s)
+    except Exception:
+        try: d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except Exception: return None
+    return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
+
+def tag(e): return e.tag.split("}")[-1]
+
+def parse(xml):
+    root = ET.fromstring(xml); out = []
+    for e in root.iter():
+        if tag(e) not in ("item", "entry"): continue
+        f = {tag(c): c for c in e}
+        title = "".join(f["title"].itertext()).strip() if "title" in f else ""
+        link = ""
+        if "link" in f: link = f["link"].get("href") or (f["link"].text or "").strip()
+        ds = next((f[k].text for k in ("pubDate", "published", "updated", "date") if k in f and f[k].text), None)
+        d = parse_date(ds)
+        if title and link and d: out.append((title, link, d))
+    return out
+
+for name, urls, flt in SOURCES:
+    got = None
+    for u in urls:
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30) as r:
+                its = parse(r.read())
+            log.append(f"{name} {u}: {len(its)} 条，最新 {max((i[2] for i in its), default=None)}")
+            if its: got = its; break
+        except Exception as ex:
+            log.append(f"{name} {u}: 失败 {type(ex).__name__} {str(ex)[:80]}")
+    if not got: failed.append(name); continue
+    for title, link, d in got:
+        if flt and not re.search(flt, title, re.I): continue
+        if now - d <= dt.timedelta(days=4):
+            items.append({"src": name, "title": title[:140], "url": link, "date": d.astimezone(dt.timezone(dt.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")})
+items.sort(key=lambda x: x["date"], reverse=True)
+os.makedirs("data", exist_ok=True)
+json.dump({"generated_at": now.isoformat(timespec="seconds"), "items": items[:30], "failed": failed}, open("data/feed.json", "w"), ensure_ascii=False, indent=1)
+open("data/_feedlog.txt", "w").write("\n".join(log))

@@ -66,6 +66,7 @@ h3{font-size:16.5px;line-height:1.4;font-weight:700}
 input[type=text],textarea{width:100%;font:inherit;font-size:16px;color:var(--tx);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:8px}
 textarea{min-height:96px;resize:vertical}
 details summary{min-height:44px;display:flex;align-items:center;font-size:14px;font-weight:700;color:var(--mu);cursor:pointer}
+.fd{display:block;padding:11px 0;border-top:1px solid var(--line);color:var(--tx);text-decoration:none;min-height:44px}.fd .m{font-size:12.5px;color:var(--mu)}.fd .t{font-size:14.5px;margin-top:1px}
 .tag{font-size:12px;border:1px solid var(--line);border-radius:5px;padding:1px 6px;color:var(--mu);margin-right:6px}
 .note{font-size:12.5px;color:var(--mu);line-height:1.7;margin-top:10px}
 .panel{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px}
@@ -91,7 +92,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const safe=u=>/^https:\/\//.test(u)?u:"#";
 const NAV=[["today","今日"],["history","历史"],["fav","收藏"],["search","搜索"]];
-let IMP={},S={fav:{},tried:{}},LB=null,IDX=[],DAYS={},cur=0,tab="today",day=null,q="";
+let FD=null,IMP={},S={fav:{},tried:{}},LB=null,IDX=[],DAYS={},cur=0,tab="today",day=null,q="";
 try{const x=JSON.parse(localStorage.getItem("ap-state"));if(x&&x.fav&&x.tried)S=x}catch(e){}
 function save(){try{localStorage.setItem("ap-state",JSON.stringify(S))}catch(e){toast("手机拒绝保存，记录可能丢失")}}
 let tt;function toast(m){let t=$("#toast");if(!t){t=document.createElement("div");t.id="toast";document.body.appendChild(t)}t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,2600)}
@@ -105,6 +106,12 @@ function delta(r){
   if(r.d_rank>0)return `<span class="dl up">▲${r.d_rank} ${s}</span>`;
   if(r.d_rank<0)return `<span class="dl dn">▼${-r.d_rank} ${s}</span>`;
   return `<span class="dl">持平 ${s}</span>`;
+}
+function feed(){
+  if(!FD)return "";
+  const L=FD.items||[],row=i=>`<a class="fd" href="${esc(safe(i.url))}" target="_blank" rel="noopener"><div class="m">${esc(i.src)}，${esc(i.date.slice(5))}</div><div class="t">${esc(i.title)}</div></a>`;
+  const head=L.slice(0,8).map(row).join(""),rest=L.slice(8);
+  return `<section><div class="sh"><h2>官方发布清单</h2><span class="cnt">自动抓取，每天 8 点</span></div><p class="hint">近 4 天各家官方博客与更新日志的新条目，只列标题和链接，没有逐条核对，解读见下方。</p>${L.length?head:'<p class="empty">近 4 天没有取到新的官方发布。</p>'}${rest.length?`<details><summary>更多（${rest.length}）</summary>${rest.map(row).join("")}</details>`:""}${FD.failed&&FD.failed.length?`<p class="note">本次没取到：${FD.failed.map(esc).join("、")}</p>`:""}</section>`;
 }
 function board(){
   if(!LB)return "";
@@ -156,7 +163,7 @@ async function render(){
     if(!d){m.innerHTML='<p class="empty">还没有内容。每天早上更新。</p>';return}
     let D;try{D=await loadDay(d)}catch(e){m.innerHTML='<p class="empty">这一天的内容暂时读不到，稍后重新打开试试。</p>';return}
     const first=IDX[0]&&IDX[0].date===d;
-    m.innerHTML=`<p class="asof">${esc(wd(d))}　${esc(D.brief||"")}</p><p class="sub">${esc(D.window||"")}${D.status==="no_update"?"今日无重要更新":""}</p>`+(first?board():"")+cards(D)+impacts(D)+blogs(D)+backup();
+    m.innerHTML=`<p class="asof">${esc(wd(d))}　${esc(D.brief||"")}</p><p class="sub">${esc(D.window||"")}${D.status==="no_update"?"今日无重要更新":""}</p>`+(first?feed()+board():"")+cards(D)+impacts(D)+blogs(D)+backup();
   }else if(tab==="history"){
     m.innerHTML=`<section><div class="sh"><h2>历史</h2><span class="cnt">${IDX.length} 天</span></div>`+IDX.map(x=>`<button class="hist" data-day="${esc(x.date)}"><div class="d">${esc(wd(x.date))}</div><div class="b">${esc(x.brief||"")}</div></button>`).join("")+`</section>`;
   }else if(tab==="fav"){
@@ -202,7 +209,7 @@ function act(a){
   if(a==="import")showBox("",true);
   if(a==="doimport"){try{const x=JSON.parse($("#box").value.replace(/^```json|```$/g,"").trim());if(!x.state||!x.state.fav||!x.state.tried)throw 0;S.fav={...S.fav,...x.state.fav};S.tried={...S.tried,...x.state.tried};save();toast("已导入");render()}catch(e){toast("内容格式不对，请粘贴完整的备份")}}
 }
-Promise.all([J("data/index.json").then(d=>IDX=d.days.sort((a,b)=>b.date.localeCompare(a.date))).catch(()=>{}),J("data/latest.json").then(d=>{if(d.arenas&&d.arenas.length)LB=d}).catch(()=>{})]).then(render);
+Promise.all([J("data/index.json").then(d=>IDX=d.days.sort((a,b)=>b.date.localeCompare(a.date))).catch(()=>{}),J("data/latest.json").then(d=>{if(d.arenas&&d.arenas.length)LB=d}).catch(()=>{}),J("data/feed.json").then(d=>FD=d).catch(()=>{})]).then(render);
 if("serviceWorker"in navigator){let rl=false;navigator.serviceWorker.addEventListener("controllerchange",()=>{if(rl||!navigator.serviceWorker.controller)return;const a=document.activeElement;if(a&&(a.tagName==="INPUT"||a.tagName==="TEXTAREA"))return;rl=true;location.reload()});navigator.serviceWorker.register("sw.js").then(r=>r.update()).catch(()=>{})}
 </script>
 </body>
