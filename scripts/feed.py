@@ -7,7 +7,6 @@ SOURCES = [  # name, [候选地址], 标题过滤
     ("Google", ["https://blog.google/technology/ai/rss/", "https://blog.google/products/gemini/rss/"], None),
     ("Anthropic", ["https://www.anthropic.com/news/rss.xml", "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml"], None),
     ("Meta", ["https://about.fb.com/news/feed/"], r"\bAI\b|Muse|Llama|model|assistant"),
-    ("DeepSeek", ["https://api-docs.deepseek.com/news/rss.xml", "https://api-docs.deepseek.com/news/atom.xml"], None),
     ("Claude Code", ["https://github.com/anthropics/claude-code/releases.atom"], None),
     ("Codex", ["https://github.com/openai/codex/releases.atom"], None),
 ]
@@ -52,6 +51,21 @@ for name, urls, flt in SOURCES:
         if flt and not re.search(flt, title, re.I): continue
         if now - d <= dt.timedelta(days=4):
             items.append({"src": name, "title": title[:140], "url": link, "date": d.astimezone(dt.timezone(dt.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")})
+# DeepSeek 没有订阅源：官方新闻页的网址以 newsYYMMDD 命名，逐日探测
+tz8 = dt.timezone(dt.timedelta(hours=8))
+n = 0
+for k in range(0, 6):
+    d = (now.astimezone(tz8) - dt.timedelta(days=k)).date()
+    u = f"https://api-docs.deepseek.com/news/news{d.strftime('%y%m%d')}"
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u + ".md", headers=UA), timeout=30) as r:
+            t = r.read().decode("utf-8", "ignore")
+        title = next((l.lstrip("# ").strip() for l in t.splitlines() if l.startswith("#")), "")
+        if title:
+            items.append({"src": "DeepSeek", "title": title[:140], "url": u, "date": d.isoformat()}); n += 1
+    except Exception as ex:
+        if "404" not in str(ex): log.append(f"DeepSeek {u}: 失败 {type(ex).__name__} {str(ex)[:60]}")
+log.append(f"DeepSeek 新闻页探测：近 6 天 {n} 条")
 items.sort(key=lambda x: x["date"], reverse=True)
 os.makedirs("data", exist_ok=True)
 json.dump({"generated_at": now.isoformat(timespec="seconds"), "items": items[:30], "failed": failed}, open("data/feed.json", "w"), ensure_ascii=False, indent=1)
