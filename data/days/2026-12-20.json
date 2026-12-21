@@ -27,28 +27,43 @@
      "label": "9to5Mac 报道",
      "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
     }
-   ]
+   ],
+   "short": "Astra",
+   "media": {
+    "label": "官方页面：图文与演示",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   }
   },
   {
    "id": "c-skydive",
    "vendor": "OpenAI",
    "date": "2026-12-14",
    "title": "Skydive：对着电脑说话，它替你点鼠标、打字",
-   "what": "ChatGPT 桌面版的新功能。你开口说话，它直接看着你的屏幕，自己点击、输入、拖动，把语音和电脑操作合在一起，延迟很低。",
+   "what": "ChatGPT 桌面版的新功能。你说话或打字，它实时看着你的整个屏幕，自己点击、输入、在各个软件里操作。以前的电脑操作是「截图、发给模型、再截图」的循环，Skydive 改成把屏幕当视频直播给模型，所以快得多。",
    "steps": [
-    "在 ChatGPT 桌面版里打开 Skydive",
-    "直接说想做的事，比如回邮件、画一张流程图",
-    "发付款这类重要操作时，它会先过一道安全检查再执行"
+    "把 ChatGPT 桌面版更新到最新版，点左下角头像右边的 Skydive 图标（也可以用 Dock 里的图标或快捷键启动）",
+    "直接说或打字交代任务，说话和打字可以随时切换；你还没说完，它常常已经开始做第一步",
+    "它会在屏幕上画圈、写字指给你看，比如教你在修图软件里该点哪里",
+    "想停下：点屏幕上的停止键、连按两次 Esc，或者直接动鼠标接管；发消息、永久删除文件之前，它会先停几秒等你确认"
    ],
-   "who": "只有 Pro 用户、macOS 桌面版能用；欧洲经济区、英国等地区暂不开放，Windows 版官方说会跟进。",
-   "vs": "官方称比 ChatGPT 现有的语音功能快 17 倍；最快模式下每分钟能点击约 300 次。现场演示里它玩了数字游戏、写了邮件、画了示意图。",
-   "caveat": "很耗额度：100 美元档每周大约只能用 5 小时，500 美元档约 25 小时，所以更适合短时间集中使用。安全方面是两层检查：先实时监测模型内部有没有异常，再交给第二个推理系统复核。",
+   "who": "ChatGPT 桌面版，macOS 和 Windows（Windows 版 12 月 18 日上线，具体范围以官方页面为准）。Pro 用户（欧洲经济区、英国、瑞士除外）和全球 Business Premium 用户可用，官方在争取开放到这些地区。",
+   "vs": "官方称响应速度是 ChatGPT 现有电脑操作的 17 倍（Fastest 档 26 倍）；在桌面软件任务评测 OSWorld 2.1 上，准确率与旧方式相近，但每个任务约 2 分钟，旧方式要 11 分钟。",
+   "caveat": "很耗额度：每周大约能用 Pro 100 档 5 小时、Pro 200 档 10 小时、Pro 500 档 25 小时（最快档只有 2.7 小时）。它还要等网页和软件自己响应，速度有上限。屏幕画面和声音官方说不保存，但会保留文字记录，以及被安全检查标记的操作记录。",
    "srcs": [
+    {
+     "label": "OpenAI 官方介绍",
+     "url": "https://openai.com/index/meet-skydive/"
+    },
     {
      "label": "TechCrunch 报道",
      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
     }
-   ]
+   ],
+   "short": "Skydive",
+   "media": {
+    "label": "官方页面：图文与发布会",
+    "url": "https://openai.com/index/meet-skydive/"
+   }
   },
   {
    "id": "c-gemini",
@@ -70,32 +85,42 @@
      "label": "Google 官方博客",
      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
     }
-   ]
+   ],
+   "short": "Gemini",
+   "media": {
+    "label": "官方页面",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   }
   },
   {
    "id": "c-claude",
    "vendor": "Anthropic",
    "date": "2026-12-17",
    "title": "Claude：口述写作、手机实时翻译、Outlook 正式可用",
-   "what": "三个更新：桌面版新增口述写作（quick write），手机版新增实时翻译（测试版），Outlook 里的 Claude 对所有付费方案正式开放。",
+   "what": "三个更新：桌面版「quick write」（测试版）让你在几乎任何应用和网页里用说话代替打字，还能让 Claude 直接起草回复；手机版新增实时翻译（测试版）；听写和语音模式支持更多语言。",
    "steps": [
-    "桌面版：在大多数应用和网页的输入框里，用说话代替打字来写和改文字",
-    "手机版：开启实时翻译，Claude 会为对话双方朗读译文",
-    "邮箱：在 Outlook 里用 Claude 起草回复、整理收件箱"
+    "桌面版：打开设置，开启 quick write（Dictate anywhere），默认用 Fn（地球键）等快捷键，按住说话",
+    "想写回复：说一句让 Claude 起草，它会把整理好的文字填进当前输入框",
+    "手机版：在聊天里请 Claude 帮你和说另一种语言的人交谈，两人共用一部手机，Claude 大声翻译双方的话"
    ],
-   "who": "口述写作：免费和个人付费方案可用，团队版、企业版没有；实时翻译：需要付费方案；Outlook：所有付费方案。",
-   "vs": "同一周，Word 增加了修订标记能力，PowerPoint 做幻灯片更快（12 月 16 日）。",
-   "caveat": "官方提醒，重要内容的译文要自己核对。（说明：这是 Anthropic 自家产品，本站文字由 Claude 撰写，请以官方说明为准。）",
+   "who": "quick write：Mac（需 macOS 14 及以上）、Windows、Linux 桌面版，免费版和 Pro、Max、Ultra 可用，团队版、企业版暂无。实时翻译：iPhone 和安卓，Pro、Max、Ultra。听写支持 60 种语言，语音模式 50 种，非英语语言为测试阶段。",
+   "vs": "以前听写主要在手机上，现在桌面上几乎任何输入框都能用。同一周，Claude for Outlook 对所有付费方案正式开放，Word 增加了修订标记能力。",
+   "caveat": "都是测试版。翻译时要告诉对方 Claude 在翻译，重要内容要自己核对。（说明：这是 Anthropic 自家产品，本站文字由 Claude 撰写，请以官方说明为准。）",
    "srcs": [
+    {
+     "label": "Claude 官方文章",
+     "url": "https://claude.com/resources/articles/talk-instead-of-type"
+    },
     {
      "label": "PYMNTS 报道",
      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-adds-dictation-live-translation-features-claude/"
-    },
-    {
-     "label": "Anthropic 发布记录",
-     "url": "https://releasebot.io/updates/anthropic"
     }
-   ]
+   ],
+   "short": "Claude",
+   "media": {
+    "label": "官方页面：图文与演示",
+    "url": "https://claude.com/resources/articles/talk-instead-of-type"
+   }
   },
   {
    "id": "c-deepseek",
@@ -120,7 +145,12 @@
      "label": "VentureBeat 报道",
      "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
     }
-   ]
+   ],
+   "short": "DeepSeek",
+   "media": {
+    "label": "官方说明页",
+    "url": "https://api-docs.deepseek.com/news/news261214/"
+   }
   },
   {
    "id": "c-muse",
@@ -146,7 +176,12 @@
      "label": "VentureBeat 报道",
      "url": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40"
     }
-   ]
+   ],
+   "short": "Muse",
+   "media": {
+    "label": "官方页面",
+    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+   }
   }
  ],
  "impacts": [
@@ -189,8 +224,8 @@
     "工作"
    ],
    "tier": "先观望",
-   "impact": "语音控制整台电脑很快，但只有 Mac 的 Pro 用户能用，而且很耗额度：100 美元档每周约 5 小时。更适合短时间集中使用，不适合当日常工具。",
-   "action": "先不开通。等 Windows 版或更低档位开放，再看实际额度消耗。"
+   "impact": "语音控制整台电脑很快，现在 Mac 和 Windows 都能用，但只对 Pro 和 Business Premium 开放，而且很耗额度：Pro 100 档每周约 5 小时。更适合短时间集中使用，不适合当日常工具。",
+   "action": "先不开通。如果你已经是 Pro，可以挑一个重复的桌面操作（比如整理文件、批量改名），试 10 分钟再决定。"
   },
   {
    "id": "i-deepseek",
@@ -240,7 +275,8 @@
     "实测二：复刻《流浪地球 2》的太空电梯镜头，它自己找资料、画静帧，还配上了原声配乐。",
     "成本：他说以上所有测试加起来，只用掉 500 美元档约 15% 的额度。",
     "他的判断：当大模型能直接操作专业软件、交出可编辑的三维工程，很多单独的 AI 视频生成工具会失去意义。这是强烈的个人观点，案例都是作者自测，没有独立验证。"
-   ]
+   ],
+   "short": "卡兹克"
   },
   {
    "id": "b-sw-1213",
@@ -255,7 +291,8 @@
     "让它用 Blender 做一段逼真的鸮鹦鹉视频：第一帧羽毛很漂亮，但视频里脸部动作和身体不协调，原因是它只建了镜头里会出现的部位。",
     "他提醒一点：ChatGPT 的记忆功能悄悄把他以前聊过的内容放进了对话，他很不喜欢这一点。",
     "他用 200 美元档，Astra 的 3 倍额度让他默认用 Ultra 模式也没超预算。文末收录了一批网友作品，比如用 Blender 复刻旧金山 Sutro 浴场。"
-   ]
+   ],
+   "short": "Simon"
   }
  ],
  "skipped": "编程工具（Claude Code、Cursor、Codex）本周只有常规版本更新，未单独收录；检索范围有限，可能有遗漏。"

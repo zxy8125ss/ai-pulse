@@ -90,6 +90,14 @@ textarea{min-height:96px;resize:vertical}
 .panel{margin-top:10px}
 .panel .row button{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;font-size:14.5px;background:#fff}
 footer{margin-top:26px;font-size:12.5px;color:var(--mu);line-height:1.7}
+.stk{position:sticky;top:0;z-index:3;background:var(--bg);display:flex;align-items:center;justify-content:space-between;min-height:48px}
+.pgn{font-size:14px;color:var(--mu)}.pgn b{color:var(--ac);font-size:16px}
+.pager{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;align-items:flex-start;margin:0 -16px}
+.pager::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;padding:2px 16px 8px;min-width:0}
+.slide .card{margin-top:10px}
+.media{display:flex;flex-direction:column;gap:2px;margin-top:12px;padding:13px 16px;border-radius:14px;background:var(--ac);color:#fff;text-decoration:none;font-size:16px;font-weight:700;min-height:56px;justify-content:center}
+.media span{font-size:12.5px;font-weight:400;opacity:.9}
 #toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 24px);background:var(--tx);color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;max-width:90%;z-index:9}
 </style>
 </head>
@@ -109,7 +117,7 @@ const wd=d=>{const x=new Date(d+"T00:00:00");return `${x.getMonth()+1}月${x.get
 async function J(u){const r=await fetch(u+"?"+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;return r.json()}
 async function loadDay(d){if(!DAYS[d])DAYS[d]=await J("data/days/"+d+".json");return DAYS[d]}
 const star=(id,type,title,date,text,url)=>`<button class="star" aria-label="收藏" aria-pressed="${!!S.fav[id]}" data-fav="${esc(id)}" data-type="${type}" data-title="${esc(title)}" data-date="${esc(date)}" data-text="${esc(text)}" data-url="${esc(url||"")}">${S.fav[id]?"★":"☆"}</button>`;
-const PARENT={features:"home",feature:"features",impacts:"home",blogs:"home",blog:"blogs",lib:"home",history:"home",mine:"home"};
+const PARENT={features:"home",impacts:"home",blogs:"home",lib:"home",history:"home",mine:"home"};
 const TITLE={features:"新功能",impacts:"对我的影响",blogs:"博主怎么看",lib:"资料库",history:"往期",mine:"我的"};
 function page(body,n){
   const p=PARENT[n];
@@ -129,18 +137,34 @@ ${top?`<div class="card one"><div class="lab">今天最值得做的一件事</di
 <button class="card mod" data-go="blogs"><div class="r"><h2>博主怎么看</h2><span class="n">${D.blogs.length} 篇</span></div><p>${esc(D.blogs.map(b=>b.author).join("、")||"今天没有")}的要点，读完不用点原文</p></button>
 <button class="card mod" data-go="lib"><div class="r"><h2>资料库</h2><span class="n">原始资料</span></div><p>官方发布清单（每天 8 点自动更新）和模型榜单，想查原始信息时看</p></button>`;
 }
-function features(D){
-  if(!D.cards.length)return '<p class="empty">今日无重要更新。</p>';
-  return D.cards.map(c=>`<button class="card li" data-go="feature" data-id="${esc(c.id)}"><div class="meta"><span class="vd">${esc(c.vendor)}</span>${esc(c.date)}</div><h3>${esc(c.title)}</h3><p class="cl">${esc(c.what)}</p><p class="go">看详细介绍 ›</p></button>`).join("")+(D.skipped?`<p class="note">${esc(D.skipped)}</p>`:"");
-}
-function feature(D,id){
-  const c=D.cards.find(x=>x.id===id);if(!c)return'<p class="empty">没有找到这一条。</p>';
+function detail(c){
   const b=(t,h)=>h?`<div class="card"><div class="lab">${t}</div>${h}</div>`:"";
-  return `<div class="hd"><button class="back" data-go="features">‹ 返回</button></div>
-<div class="meta" style="margin-top:6px"><span class="vd">${esc(c.vendor)}</span>${esc(c.date)}</div><h1 class="dt">${esc(c.title)}</h1>
-<div class="card" style="margin-top:12px"><div class="lab">是什么</div><p>${esc(c.what)}</p></div>
+  return `<div class="slide"><div class="meta"><span class="vd">${esc(c.vendor)}</span>${esc(c.date)}</div><h1 class="dt">${esc(c.title)}</h1>
+<a class="media" href="${esc(safe(c.media.url))}" target="_blank" rel="noopener">▶ ${esc(c.media.label)}<span>点开看官方的截图和视频</span></a>
+<div class="card"><div class="lab">是什么</div><p>${esc(c.what)}</p></div>
 ${b("怎么用",`<ol class="st">${c.steps.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>`)}${b("谁能用",`<p>${esc(c.who)}</p>`)}${b("比以前强在哪",`<p>${esc(c.vs)}</p>`)}${b("要注意",`<p>${esc(c.caveat)}</p>`)}
-<div class="row">${c.srcs.map(s=>`<a href="${esc(safe(s.url))}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join("")}${star(c.id,"功能",c.title,c.date,c.what,c.srcs[0].url)}</div>`;
+<div class="row">${c.srcs.map(s=>`<a href="${esc(safe(s.url))}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join("")}${star(c.id,"功能",c.title,c.date,c.what,c.srcs[0].url)}</div></div>`;
+}
+function bslide(b){
+  return `<div class="slide"><div class="meta"><span class="vd">观点</span>${esc(b.author)}，${esc(b.date)}</div><h1 class="dt">${esc(b.title)}</h1>
+<div class="card" style="margin-top:12px"><div class="lab">要点</div><ul class="dots">${b.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>
+<div class="row"><a href="${esc(safe(b.url))}" target="_blank" rel="noopener">原文（可选）</a>${star(b.id,"博主",b.title,b.date,b.points[0],b.url)}</div></div>`;
+}
+let pi=0;
+function pager(title,items,fn,tip){
+  if(!items.length)return page('<p class="empty">今天没有。</p>',"features");
+  return `<div class="stk"><button class="back" data-go="home">‹ 首页</button><span class="pgn">${title} <b id="cn">${pi+1}</b> / ${items.length}</span></div>
+<div class="seg" id="chips" role="tablist">${items.map((x,i)=>`<button role="tab" data-pi="${i}" aria-selected="${i===pi}">${esc(x.short||x.title)}</button>`).join("")}</div>
+<div class="pager" id="pager">${items.map(fn).join("")}</div><p class="note" style="text-align:center">${tip}</p>`;
+}
+function syncPager(){
+  document.querySelectorAll("#chips button").forEach((b,i)=>b.setAttribute("aria-selected",i===pi));
+  const c=$("#chips"),sel=c&&c.querySelector("[aria-selected=true]"),n=$("#cn");if(n)n.textContent=pi+1;
+  if(sel)c.scrollTo({left:sel.offsetLeft-(c.clientWidth-sel.offsetWidth)/2,behavior:"smooth"});
+}
+function bindPager(){
+  const pg=$("#pager");if(!pg)return;pg.scrollLeft=pi*pg.clientWidth;let t;
+  pg.addEventListener("scroll",()=>{clearTimeout(t);t=setTimeout(()=>{const w=pg.clientWidth||1,i=Math.round(pg.scrollLeft/w);if(i!==pi){pi=i;syncPager();scrollTo(0,0)}},90)},{passive:true});
 }
 function impact(i){
   const t=S.tried[i.id],c={"值得做":"t1","先观望":"t2","不用管":"t3"}[i.tier];
@@ -154,16 +178,6 @@ function impacts(D){
   return `<div class="seg" role="tablist">${T.map(t=>`<button role="tab" aria-selected="${t===tier}" data-tier="${t}">${t}（${L.filter(i=>i.tier===t).length}）</button>`).join("")}</div>`+(L.filter(i=>i.tier===tier).map(impact).join("")||'<p class="empty">这一档今天没有。</p>');
 }
 let IMP={};
-function blogs(D){
-  if(!D.blogs.length)return'<p class="empty">今天没有。</p>';
-  return D.blogs.map(b=>`<button class="card li" data-go="blog" data-id="${esc(b.id)}"><div class="meta"><span class="vd">观点</span>${esc(b.author)}，${esc(b.date)}</div><h3>${esc(b.title)}</h3><p class="cl">${esc(b.points[0])}</p><p class="go">看 ${b.points.length} 条要点 ›</p></button>`).join("")+'<p class="note">要点是我用自己的话写的，读完不用点原文。有些原文在手机上会要求下载其他 App 才能看全。</p>';
-}
-function blog(D,id){
-  const b=D.blogs.find(x=>x.id===id);if(!b)return'<p class="empty">没有找到。</p>';
-  return `<div class="hd"><button class="back" data-go="blogs">‹ 返回</button></div><div class="meta" style="margin-top:6px"><span class="vd">观点</span>${esc(b.author)}，${esc(b.date)}</div><h1 class="dt">${esc(b.title)}</h1>
-<div class="card" style="margin-top:12px"><div class="lab">要点</div><ul class="dots">${b.points.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>
-<div class="row"><a href="${esc(safe(b.url))}" target="_blank" rel="noopener">原文（可选）</a>${star(b.id,"博主",b.title,b.date,b.points[0],b.url)}</div>`;
-}
 function libr(){
   const dl=r=>r.new?'<span class="dl up">新上榜</span>':(r.d_rank?(r.d_rank>0?`<span class="dl up">▲${r.d_rank}</span>`:`<span class="dl dn">▼${-r.d_rank}</span>`):"");
   const seg=`<div class="seg"><button aria-selected="${lib==="feed"}" data-lib="feed">官方发布清单</button><button aria-selected="${lib==="board"}" data-lib="board">模型榜单</button></div>`;
@@ -194,18 +208,17 @@ async function render(){
   const isToday=IDX[0]&&IDX[0].date===d;
   let h;
   if(n==="home")h=home(D,d,isToday);
-  else if(n==="features")h=page(features(D),n);
-  else if(n==="feature")h=feature(D,V.id);
+  else if(n==="features")h=pager("新功能",D.cards,detail,"左右滑动切换下一个功能");
   else if(n==="impacts")h=page(impacts(D),n);
-  else if(n==="blogs")h=page(blogs(D),n);
-  else if(n==="blog")h=blog(D,V.id);
+  else if(n==="blogs")h=pager("博主怎么看",D.blogs,bslide,"左右滑动切换下一位博主。要点是我用自己的话写的，读完不用点原文。");
   else if(n==="lib")h=page(libr(),n);
   else if(n==="history")h=page(history(),n);
   else if(n==="mine")h=page(mine(),n);
   m.innerHTML=h;
+  bindPager();
   if(n==="history"&&q.trim())doSearch();
 }
-function go(n,id){V={n,id};render();scrollTo(0,0)}
+function go(n,id){V={n,id};if(n==="features"||n==="blogs")pi=0;render();scrollTo(0,0)}
 async function doSearch(){
   const r=$("#res");if(!r)return;const k=q.trim().toLowerCase();
   if(!k){render();return}
@@ -223,6 +236,7 @@ document.addEventListener("click",e=>{
   if(b=t.closest("[data-go]")){const n=b.dataset.go;if(n==="history")q="";go(n,b.dataset.id);return}
   if(b=t.closest("[data-today]")){curDay=null;go("home");return}
   if(b=t.closest("[data-day]")){curDay=b.dataset.day;go("home");return}
+  if(b=t.closest("[data-pi]")){const i=+b.dataset.pi,pg=$("#pager");pi=i;syncPager();pg.scrollTo({left:i*pg.clientWidth,behavior:"smooth"});scrollTo(0,0);return}
   if(b=t.closest("[data-tier]")){tier=b.dataset.tier;render();return}
   if(b=t.closest("[data-lib]")){lib=b.dataset.lib;render();return}
   if(b=t.closest("[data-a]")){cur=+b.dataset.a;render();return}
