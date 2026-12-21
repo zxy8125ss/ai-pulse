@@ -2,7 +2,6 @@ probe text 2026-12-11: 0
 probe text 2026-12-10: 0
 probe text 2026-12-12: 0
 probe text 2026-12-09: 0
-text_style_control/full/"category"='overall' AND "leaderboard_publish_date"='2026-12-13': The read operation timed out
 probe text 2026-12-13: 0
 probe text 2026-12-08: 0
 probe text 2026-12-07: 0
@@ -22,16 +21,20 @@ probe coding 2026-12-04: 0
 probe webdev 2026-12-11: 0
 probe webdev 2026-12-10: 100
 probe image 2026-12-09: 0
+text_to_image/full/"category"='overall' AND "leaderboard_publish_date"='2026-12-08': HTTP Error 503: Service Unavailable
+text_to_image/full/"category"='overall' AND "leaderboard_publish_date"='2026-12-08': HTTP Error 503: Service Unavailable
 probe image 2026-12-08: 89
-probe video 2026-12-09: 0
+text_to_video/full/"category"='overall' AND "leaderboard_publish_date"='2026-12-09': HTTP Error 503: Service Unavailable
+text_to_video/full/"category"='overall' AND "leaderboard_publish_date"='2026-12-09': HTTP Error 503: Service Unavailable
+text_to_video/full/"category"='overall' AND "leaderboard_publish_date"='2026-12-09': HTTP Error 503: Service Unavailable
+probe video 2026-12-09: None
 probe video 2026-12-08: 0
-text_to_video/full/"category"='overall' AND "leaderboard_publish_date"='2026-12-10': The read operation timed out
 probe video 2026-12-10: 0
+text_to_video/full/"category"='overall' AND "leaderboard_publish_date"='2026-12-07': The read operation timed out
 probe video 2026-12-07: 0
 probe video 2026-12-11: 0
 probe video 2026-12-06: 0
 probe video 2026-12-05: 0
 probe video 2026-12-04: 0
-text_to_video/full/"category"='overall' AND "leaderboard_publish_date"='2026-12-03': The read operation timed out
 probe video 2026-12-03: 0
 probe video 2026-12-02: 0
