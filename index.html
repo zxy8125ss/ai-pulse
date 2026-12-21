@@ -96,6 +96,7 @@ footer{margin-top:26px;font-size:12.5px;color:var(--mu);line-height:1.7}
 .pager::-webkit-scrollbar{display:none}
 .slide{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;padding:2px 16px 8px;min-width:0}
 .slide .card{margin-top:10px}
+.fig{margin:12px 0 0}.fig img,.fig video{width:100%;display:block;border-radius:10px;background:#E1E7EC}.fig figcaption{font-size:12.5px;color:var(--mu);margin-top:6px;line-height:1.5}.fig.bad img,.fig.bad video{display:none}.fig.bad::before{content:"这张图没能加载，可能受网络限制，请点上方的官方页面查看";display:block;padding:14px;border:1px dashed var(--line);border-radius:10px;font-size:13px;color:var(--mu)}
 .media{display:flex;flex-direction:column;gap:2px;margin-top:12px;padding:13px 16px;border-radius:14px;background:var(--ac);color:#fff;text-decoration:none;font-size:16px;font-weight:700;min-height:56px;justify-content:center}
 .media span{font-size:12.5px;font-weight:400;opacity:.9}
 #toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 24px);background:var(--tx);color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;max-width:90%;z-index:9}
@@ -137,12 +138,15 @@ ${top?`<div class="card one"><div class="lab">今天最值得做的一件事</di
 <button class="card mod" data-go="blogs"><div class="r"><h2>博主怎么看</h2><span class="n">${D.blogs.length} 篇</span></div><p>${esc(D.blogs.map(b=>b.author).join("、")||"今天没有")}的要点，读完不用点原文</p></button>
 <button class="card mod" data-go="lib"><div class="r"><h2>资料库</h2><span class="n">原始资料</span></div><p>官方发布清单（每天 8 点自动更新）和模型榜单，想查原始信息时看</p></button>`;
 }
+function figs(c,at){
+  return (c.figs||[]).filter(x=>x.at===at).map(x=>`<figure class="fig">${x.type==="video"?`<video src="${esc(safe(x.url))}#t=0.1" controls playsinline muted preload="metadata" onerror="this.closest('figure').classList.add('bad')"></video>`:`<img src="${esc(safe(x.url))}" alt="${esc(x.cap)}" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('bad')">`}<figcaption>${esc(x.cap)}　来源：${esc(x.src)}</figcaption></figure>`).join("");
+}
 function detail(c){
   const b=(t,h)=>h?`<div class="card"><div class="lab">${t}</div>${h}</div>`:"";
   return `<div class="slide"><div class="meta"><span class="vd">${esc(c.vendor)}</span>${esc(c.date)}</div><h1 class="dt">${esc(c.title)}</h1>
 <a class="media" href="${esc(safe(c.media.url))}" target="_blank" rel="noopener">▶ ${esc(c.media.label)}<span>点开看官方的截图和视频</span></a>
-<div class="card"><div class="lab">是什么</div><p>${esc(c.what)}</p></div>
-${b("怎么用",`<ol class="st">${c.steps.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>`)}${b("谁能用",`<p>${esc(c.who)}</p>`)}${b("比以前强在哪",`<p>${esc(c.vs)}</p>`)}${b("要注意",`<p>${esc(c.caveat)}</p>`)}
+<div class="card"><div class="lab">是什么</div><p>${esc(c.what)}</p>${figs(c,"what")}</div>
+${b("怎么用",`<ol class="st">${c.steps.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>${figs(c,"steps")}`)}${b("谁能用",`<p>${esc(c.who)}</p>`)}${b("比以前强在哪",`<p>${esc(c.vs)}</p>${figs(c,"vs")}`)}${b("要注意",`<p>${esc(c.caveat)}</p>`)}
 <div class="row">${c.srcs.map(s=>`<a href="${esc(safe(s.url))}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join("")}${star(c.id,"功能",c.title,c.date,c.what,c.srcs[0].url)}</div></div>`;
 }
 function bslide(b){

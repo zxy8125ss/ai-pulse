@@ -11,11 +11,11 @@
    "title": "GPT-6.3 Astra：能直接听懂声音、看懂视频，还能连续干好几个小时",
    "what": "OpenAI 的新旗舰模型。最大的变化是它不再需要先把录音转成文字、把视频切成截图，而是直接理解声音和动作。另一个新东西叫「持续模式」：给它一个目标，它自己反复试、反复改，不用你盯着。",
    "steps": [
-    "在 ChatGPT 里选 GPT-6.3 Astra，直接上传录音或视频，让它分析",
-    "做代码或作品：在 Codex 里打开「持续模式」（模型选择器旁边的按钮），给一个目标让它自己迭代",
-    "开发者：API 模型名 gpt-6.3-astra，音频和视频可直接传入"
+    "在 ChatGPT 或 Codex 里选 GPT-6.3 Astra，直接把视频或录音拖进去，再问问题",
+    "要它长时间自己干活：在 Codex 设置里打开持续模式（persistent mode），给一个目标",
+    "开发者：API 模型名 gpt-6.3-astra，音频和视频可通过 Responses API 和 Agents API 传入"
    ],
-   "who": "ChatGPT 的 Plus、Pro、Business、Edu、Enterprise 用户都能用，用量是上一代的 3 倍；API 价格不变，每百万 token 输入 8 美元、输出 40 美元。",
+   "who": "ChatGPT 和 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户都能用，用量是上一代的 3 倍；API 价格不变，每百万 token 输入 8 美元、输出 40 美元。",
    "vs": "官方举例：给它一段网球对拉的视频，它能结合画面和击球声音，推算出球的三维轨迹和过网高度。官方称在编程评测 Terminal-Bench 4.1 上超过 Claude Fable 5.2 和 Gemini 4 Neon，单个任务成本约为 Fable 的十分之一。",
    "caveat": "持续模式目前在 Codex 和 API 里，官方说可连续工作数小时，有时超过一天。评测数字是厂商自己的测试，不等于你实际用起来的结果。",
    "srcs": [
@@ -32,7 +32,16 @@
    "media": {
     "label": "官方页面：图文与演示",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-   }
+   },
+   "figs": [
+    {
+     "at": "what",
+     "type": "img",
+     "url": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/aa1b62eb-52d1-49a4-b9d2-b2fff24cc72c.586f05b4.jpg",
+     "cap": "用 Astra 做视频和动画的官方示例画面",
+     "src": "OpenAI 官方页面"
+    }
+   ]
   },
   {
    "id": "c-skydive",
@@ -63,7 +72,30 @@
    "media": {
     "label": "官方页面：图文与发布会",
     "url": "https://openai.com/index/meet-skydive/"
-   }
+   },
+   "figs": [
+    {
+     "at": "steps",
+     "type": "img",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/2LaaQFnFdEFT1Zd8U65sKK/8fed9d66c4e8fb2bf42c392b73e89992/skydive-chatgpt-entry-point.png?w=900&q=80&fm=webp",
+     "cap": "第 1 步：ChatGPT 左下角的 Skydive 图标",
+     "src": "OpenAI 官方页面"
+    },
+    {
+     "at": "steps",
+     "type": "img",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/5ON8TpNvUDmxxaoyZikbxL/83fc5ad49b8283ebe1a28876ed9550f6/skydive-macos-dock-hover.png?w=900&q=80&fm=webp",
+     "cap": "Dock 里的 Skydive 图标，也可以从这里启动",
+     "src": "OpenAI 官方页面"
+    },
+    {
+     "at": "vs",
+     "type": "img",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/35OzUnA9owtrPsmfmbPxpu/d9ef0a7d9b3cd5f7edef946549aba5ec/meet-skydive-filmstrip-desktop-light.png?w=900&q=80&fm=webp",
+     "cap": "官方对比图：旧方式反复截图，Skydive 连续看直播画面",
+     "src": "OpenAI 官方页面"
+    }
+   ]
   },
   {
    "id": "c-gemini",
@@ -77,7 +109,7 @@
     "中途可以在「Activity」里看进度或接手；发信、付款会请你语音或一键确认",
     "Gemini Live：点 Live 图标，打开摄像头或共享屏幕，说完可以挂掉，它在后台继续做，完成后通知你"
    ],
-   "who": "Agent 标签免费，目前只在美国、加拿大、澳大利亚、韩国可用，明年初扩展到更多国家；打电话只在美、加、澳、新西兰，付款只在美国。升级后的 Gemini Live 在安卓和 iOS 上免费，支持 70 多种语言，范围更广（不含英国和欧洲经济区）。",
+   "who": "新 Agent：美国、加拿大、澳大利亚、韩国，手机、网页、macOS、Windows 都有，明年初扩展到更多国家，免费。打电话只在美、加、澳、新西兰，Google Pay 付款只在美国，读取短信是美国 Google AI 订阅用户在安卓上的测试版。升级后的 Gemini Live：安卓和 iOS，免费，70 多种语言，在已开放 Gemini Live 的地区可用（不含英国和欧洲经济区）。",
    "vs": "以前是一问一答。现在能跨 Gmail、日历、网盘和网页持续办事；遇到需要登录的网站，经你同意后可通过 Google 密码管理器代为登录，而不暴露密码。",
    "caveat": "你能不能用，取决于所在地区和账号。",
    "srcs": [
@@ -90,7 +122,8 @@
    "media": {
     "label": "官方页面",
     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
-   }
+   },
+   "figs": []
   },
   {
    "id": "c-claude",
@@ -104,7 +137,7 @@
     "手机版：在聊天里请 Claude 帮你和说另一种语言的人交谈，两人共用一部手机，Claude 大声翻译双方的话"
    ],
    "who": "quick write：Mac（需 macOS 14 及以上）、Windows、Linux 桌面版，免费版和 Pro、Max、Ultra 可用，团队版、企业版暂无。实时翻译：iPhone 和安卓，Pro、Max、Ultra。听写支持 60 种语言，语音模式 50 种，非英语语言为测试阶段。",
-   "vs": "以前听写主要在手机上，现在桌面上几乎任何输入框都能用。同一周，Claude for Outlook 对所有付费方案正式开放，Word 增加了修订标记能力。",
+   "vs": "以前听写主要在手机上，现在桌面上几乎任何输入框都能用。语音模式也能直接派任务（做幻灯片、写文档、改表格），说完可以接着聊，Pro、Max、Ultra、Team 可用。同一周，Claude for Outlook 对所有付费方案正式开放。",
    "caveat": "都是测试版。翻译时要告诉对方 Claude 在翻译，重要内容要自己核对。（说明：这是 Anthropic 自家产品，本站文字由 Claude 撰写，请以官方说明为准。）",
    "srcs": [
     {
@@ -120,7 +153,30 @@
    "media": {
     "label": "官方页面：图文与演示",
     "url": "https://claude.com/resources/articles/talk-instead-of-type"
-   }
+   },
+   "figs": [
+    {
+     "at": "steps",
+     "type": "img",
+     "url": "https://assets.claude.com/e5cf3765a7265a7d23dfe873635afcb1fa37ce21.gif",
+     "cap": "quick write 演示：让 Claude 起草邮件回复，再口述一条工作群消息",
+     "src": "Claude 官方文章"
+    },
+    {
+     "at": "steps",
+     "type": "img",
+     "url": "https://assets.claude.com/e7322b92dc297a104c4812f4f24c6c367c4ccbf2.png",
+     "cap": "实时翻译：上半屏法语，下半屏英语",
+     "src": "Claude 官方文章"
+    },
+    {
+     "at": "vs",
+     "type": "img",
+     "url": "https://assets.claude.com/9b4f55aa936f44df2fae7c063e1fb591be6302ab.png",
+     "cap": "语音模式派任务：说一句话，让它找笔记、做幻灯片",
+     "src": "Claude 官方文章"
+    }
+   ]
   },
   {
    "id": "c-deepseek",
@@ -150,7 +206,8 @@
    "media": {
     "label": "官方说明页",
     "url": "https://api-docs.deepseek.com/news/news261214/"
-   }
+   },
+   "figs": []
   },
   {
    "id": "c-muse",
@@ -164,7 +221,7 @@
     "编辑时选中某个关键帧，说「这里光线暖一点」，只改那一刻",
     "做好后直接分享到 Instagram、WhatsApp、Messenger 等"
    ],
-   "who": "Muse 和 Meta AI 里已上线，Instagram、Edits、WhatsApp、Messenger 陆续接入，开发者可通过 Meta Model API 使用（媒体报道的价格：视频每秒 0.08 美元）。各地区开放情况官方没有逐一说明。",
+   "who": "Muse 和 Meta AI 里已上线；Instagram（给照片加动态视频效果）、Edits、WhatsApp、Messenger 也在陆续接入；开发者可通过 Meta Model API 和 Muse Code 使用（媒体报道的价格：视频每秒 0.08 美元）。各地区开放情况官方没有逐一说明。",
    "vs": "上一代主要是短片段。现在有同步声音、能延长、能多镜头拼接；产物带不可见水印 Content Seal，用来标明是 AI 生成。它在 LMArena 视频生成榜排第一。",
    "caveat": "水印肉眼看不到，在别的平台上不一定能被识别。",
    "srcs": [
@@ -181,7 +238,30 @@
    "media": {
     "label": "官方页面",
     "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
-   }
+   },
+   "figs": [
+    {
+     "at": "what",
+     "type": "video",
+     "url": "https://about.fb.com/wp-content/uploads/2026/12/01_Carousel-01.mp4",
+     "cap": "官方演示：单段最长 30 秒，一个需求可拆成多个场景拼成长视频",
+     "src": "Meta 官方页面"
+    },
+    {
+     "at": "steps",
+     "type": "video",
+     "url": "https://about.fb.com/wp-content/uploads/2026/12/01_Carousel-02.mp4",
+     "cap": "官方演示：延长片段，延续动作、光线和声音",
+     "src": "Meta 官方页面"
+    },
+    {
+     "at": "steps",
+     "type": "video",
+     "url": "https://about.fb.com/wp-content/uploads/2026/12/01_Carousel-03.mp4",
+     "cap": "官方演示：在「Ideas」标签里找预设和灵感",
+     "src": "Meta 官方页面"
+    }
+   ]
   }
  ],
  "impacts": [
