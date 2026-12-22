@@ -1,6 +1,72 @@
 {
- "generated_at": "2026-12-21T04:05:36+00:00",
+ "generated_at": "2026-12-22T02:30:13+00:00",
  "items": [
+  {
+   "src": "Meta",
+   "title": "Muse Network: Connect Your Muses and Get More Done Together",
+   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+   "date": "2026-12-22 04:20"
+  },
+  {
+   "src": "Claude Code",
+   "title": "Claude Code v2.1.354",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+   "date": "2026-12-22 03:35"
+  },
+  {
+   "src": "Google",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "date": "2026-12-22 00:00"
+  },
+  {
+   "src": "OpenAI",
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "date": "2026-12-21 22:00"
+  },
+  {
+   "src": "OpenAI",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "date": "2026-12-21 14:00"
+  },
+  {
+   "src": "OpenAI",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "date": "2026-12-21 13:44"
+  },
+  {
+   "src": "OpenAI",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "date": "2026-12-21 08:00"
+  },
+  {
+   "src": "OpenAI",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "date": "2026-12-21 08:00"
+  },
+  {
+   "src": "Anthropic",
+   "title": "Updating Claude’s constitution",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "date": "2026-12-21 08:00"
+  },
+  {
+   "src": "Anthropic",
+   "title": "Piloting a speed limit on AI self-improvement",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "date": "2026-12-21 08:00"
+  },
+  {
+   "src": "Anthropic",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21 08:00"
+  },
   {
    "src": "Claude Code",
    "title": "Claude Code v2.1.353",
@@ -24,66 +90,6 @@
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
    "url": "https://openai.com/index/human-oversight-of-ai-research",
    "date": "2026-12-18 19:30"
-  },
-  {
-   "src": "OpenAI",
-   "title": "How we built Intelligent UI in ChatGPT",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "date": "2026-12-18 16:00"
-  },
-  {
-   "src": "OpenAI",
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "date": "2026-12-18 16:00"
-  },
-  {
-   "src": "OpenAI",
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "date": "2026-12-18 08:00"
-  },
-  {
-   "src": "OpenAI",
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "url": "https://openai.com/business/customer-stories/qodo",
-   "date": "2026-12-18 08:00"
-  },
-  {
-   "src": "OpenAI",
-   "title": "Market beyond your means",
-   "url": "https://openai.com/index/market-beyond-your-means",
-   "date": "2026-12-18 08:00"
-  },
-  {
-   "src": "Anthropic",
-   "title": "Expanding our safeguards on AI research",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "date": "2026-12-18 08:00"
-  },
-  {
-   "src": "Claude Code",
-   "title": "Claude Code v2.1.352",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-   "date": "2026-12-18 02:35"
-  },
-  {
-   "src": "Google",
-   "title": "Introducing EmbeddingGemma for Biomedicine",
-   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "date": "2026-12-18 01:00"
-  },
-  {
-   "src": "Google",
-   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-   "date": "2026-12-18 01:00"
-  },
-  {
-   "src": "Google",
-   "title": "What artists taught us about creative tools in 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-   "date": "2026-12-17 22:00"
   }
  ],
  "failed": []
