@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T02:30:13+00:00",
+ "generated_at": "2026-12-23T00:55:08+00:00",
  "attribution": "LMArena Leaderboard Dataset (CC BY 4.0)",
  "arenas": [
   {
@@ -7,98 +7,118 @@
    "label": "文本总榜",
    "config": "text_style_control",
    "category": "overall",
-   "date": "2026-12-18",
-   "prev_date": null,
+   "date": "2026-12-20",
+   "prev_date": "2026-12-15",
    "rows": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "openai",
-     "score": 1549.6,
-     "lo": 1538.6,
-     "hi": 1560.7,
-     "votes": 4143.0
+     "score": 1551.5,
+     "lo": 1541.4,
+     "hi": 1561.7,
+     "votes": 5008.0,
+     "d_rank": 0,
+     "d_score": 2.3
     },
     {
      "rank": 2,
      "model": "Gemini 4 Carbon (High)",
      "org": "google",
-     "score": 1527.0,
-     "lo": 1520.4,
-     "hi": 1533.6,
-     "votes": 12069.0
+     "score": 1528.3,
+     "lo": 1521.8,
+     "hi": 1534.8,
+     "votes": 12857.0,
+     "d_rank": 0,
+     "d_score": 0.3
     },
     {
      "rank": 3,
      "model": "Gemini 4 Argon (High)",
      "org": "google",
-     "score": 1522.7,
-     "lo": 1518.1,
-     "hi": 1527.2,
-     "votes": 44564.0
+     "score": 1523.0,
+     "lo": 1518.5,
+     "hi": 1527.6,
+     "votes": 44426.0,
+     "d_rank": 0,
+     "d_score": 0.3
     },
     {
      "rank": 4,
      "model": "Gemini 4 Neon (xHigh)",
      "org": "google",
-     "score": 1513.5,
-     "lo": 1507.2,
-     "hi": 1519.9,
-     "votes": 13829.0
+     "score": 1514.0,
+     "lo": 1507.7,
+     "hi": 1520.3,
+     "votes": 14782.0,
+     "d_rank": 1,
+     "d_score": 2.6
     },
     {
      "rank": 5,
      "model": "Muse Wonder (Max)",
      "org": "meta",
-     "score": 1513.2,
-     "lo": 1508.0,
-     "hi": 1518.4,
-     "votes": 24740.0
+     "score": 1513.8,
+     "lo": 1508.6,
+     "hi": 1519.0,
+     "votes": 25614.0,
+     "d_rank": -1,
+     "d_score": 1.0
     },
     {
      "rank": 6,
      "model": "Claude Fable 5.2 (Max)",
      "org": "anthropic",
-     "score": 1506.6,
-     "lo": 1499.5,
-     "hi": 1513.6,
-     "votes": 10305.0
+     "score": 1505.9,
+     "lo": 1498.9,
+     "hi": 1512.9,
+     "votes": 10635.0,
+     "d_rank": 0,
+     "d_score": -0.7
     },
     {
      "rank": 7,
      "model": "Claude Fable 5 (High)",
      "org": "anthropic",
-     "score": 1503.9,
-     "lo": 1499.7,
-     "hi": 1508.1,
-     "votes": 45001.0
+     "score": 1504.1,
+     "lo": 1499.9,
+     "hi": 1508.3,
+     "votes": 44974.0,
+     "d_rank": 1,
+     "d_score": 0.1
     },
     {
      "rank": 8,
      "model": "Claude Opus 5.5 (High)",
      "org": "anthropic",
-     "score": 1503.7,
-     "lo": 1498.5,
-     "hi": 1509.0,
-     "votes": 24236.0
+     "score": 1503.4,
+     "lo": 1498.1,
+     "hi": 1508.6,
+     "votes": 24612.0,
+     "d_rank": -1,
+     "d_score": -0.9
     },
     {
      "rank": 9,
      "model": "Claude Opus 4.6 (High)",
      "org": "anthropic",
-     "score": 1502.9,
-     "lo": 1499.6,
-     "hi": 1506.2,
-     "votes": 83742.0
+     "score": 1502.7,
+     "lo": 1499.5,
+     "hi": 1506.0,
+     "votes": 83673.0,
+     "d_rank": 0,
+     "d_score": -0.1
     },
     {
      "rank": 10,
-     "model": "Claude Opus 4.7 (High)",
+     "model": "Claude Fable 5.1 (Max)",
      "org": "anthropic",
      "score": 1501.3,
-     "lo": 1497.5,
-     "hi": 1505.0,
-     "votes": 63760.0
+     "lo": 1496.3,
+     "hi": 1506.3,
+     "votes": 27422.0,
+     "d_rank": 1,
+     "d_score": 1.1
     }
    ]
   },
@@ -107,53 +127,63 @@
    "label": "编程",
    "config": "text_style_control",
    "category": "coding",
-   "date": "2026-12-18",
-   "prev_date": null,
+   "date": "2026-12-20",
+   "prev_date": "2026-12-15",
    "rows": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "openai",
-     "score": 1575.3,
-     "lo": 1550.0,
-     "hi": 1600.6,
-     "votes": 574.0
+     "score": 1581.8,
+     "lo": 1559.4,
+     "hi": 1604.3,
+     "votes": 761.0,
+     "d_rank": 0,
+     "d_score": 0.5
     },
     {
      "rank": 2,
      "model": "Gemini 4 Argon (High)",
      "org": "google",
-     "score": 1557.3,
-     "lo": 1549.6,
-     "hi": 1565.0,
-     "votes": 9454.0
+     "score": 1557.7,
+     "lo": 1550.0,
+     "hi": 1565.4,
+     "votes": 9434.0,
+     "d_rank": 0,
+     "d_score": 0.4
     },
     {
      "rank": 3,
      "model": "Gemini 4 Carbon (High)",
      "org": "google",
-     "score": 1555.3,
-     "lo": 1542.4,
-     "hi": 1568.1,
-     "votes": 2408.0
+     "score": 1556.6,
+     "lo": 1544.2,
+     "hi": 1569.1,
+     "votes": 2584.0,
+     "d_rank": 0,
+     "d_score": -0.0
     },
     {
      "rank": 4,
      "model": "Gemini 4 Neon (xHigh)",
      "org": "google",
-     "score": 1553.5,
+     "score": 1553.1,
      "lo": 1541.4,
-     "hi": 1565.5,
-     "votes": 2865.0
+     "hi": 1564.9,
+     "votes": 3084.0,
+     "d_rank": 0,
+     "d_score": -0.2
     },
     {
      "rank": 5,
-     "model": "Muse Wonder (Max)",
-     "org": "meta",
-     "score": 1551.2,
-     "lo": 1542.1,
-     "hi": 1560.4,
-     "votes": 5512.0
+     "model": "Claude Opus 4.7 (High)",
+     "org": "anthropic",
+     "score": 1551.4,
+     "lo": 1545.6,
+     "hi": 1557.3,
+     "votes": 18179.0,
+     "d_rank": 0,
+     "d_score": 0.2
     }
    ]
   },
@@ -162,62 +192,62 @@
    "label": "网页开发",
    "config": "webdev",
    "category": "overall",
-   "date": "2026-12-18",
-   "prev_date": "2026-12-10",
+   "date": "2026-12-21",
+   "prev_date": "2026-12-13",
    "rows": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "openai",
-     "score": 1942.4,
-     "lo": 1922.9,
-     "hi": 1961.8,
-     "votes": 1875,
-     "new": true
+     "score": 1939.5,
+     "lo": 1921.3,
+     "hi": 1957.6,
+     "votes": 2222,
+     "d_rank": 0,
+     "d_score": -11.8
     },
     {
      "rank": 2,
      "model": "Claude Opus 5.5 (Max)",
      "org": "anthropic",
-     "score": 1818.7,
-     "lo": 1809.1,
-     "hi": 1828.3,
-     "votes": 6453,
-     "d_rank": -1,
-     "d_score": 1.3
+     "score": 1819.8,
+     "lo": 1810.4,
+     "hi": 1829.3,
+     "votes": 6691,
+     "d_rank": 0,
+     "d_score": 2.2
     },
     {
      "rank": 3,
      "model": "Claude Fable 5.2 (xHigh)",
      "org": "anthropic",
-     "score": 1817.7,
-     "lo": 1805.3,
-     "hi": 1830.0,
-     "votes": 3433,
-     "d_rank": -1,
-     "d_score": 2.2
+     "score": 1817.2,
+     "lo": 1805.2,
+     "hi": 1829.2,
+     "votes": 3651,
+     "d_rank": 0,
+     "d_score": 0.5
     },
     {
      "rank": 4,
      "model": "GPT-6.2 Astra (Max)",
      "org": "openai",
-     "score": 1776.9,
-     "lo": 1766.2,
-     "hi": 1787.6,
-     "votes": 4273,
-     "d_rank": -1,
-     "d_score": 4.6
+     "score": 1780.2,
+     "lo": 1769.7,
+     "hi": 1790.7,
+     "votes": 4526,
+     "d_rank": 0,
+     "d_score": 6.2
     },
     {
      "rank": 5,
-     "model": "Claude Sonnet 5.5 (xHigh)",
-     "org": "anthropic",
-     "score": 1771.1,
-     "lo": 1762.8,
-     "hi": 1779.3,
-     "votes": 8650,
-     "d_rank": -1,
-     "d_score": -0.5
+     "model": "Kimi K3.2 Flash (Max)",
+     "org": "moonshot",
+     "score": 1775.8,
+     "lo": 1756.7,
+     "hi": 1795.0,
+     "votes": 1323,
+     "new": true
     }
    ]
   },
@@ -291,53 +321,63 @@
    "label": "视频生成",
    "config": "text_to_video",
    "category": "overall",
-   "date": "2026-12-16",
-   "prev_date": null,
+   "date": "2026-12-21",
+   "prev_date": "2026-12-16",
    "rows": [
     {
      "rank": 1,
      "model": "Muse Video 2",
      "org": "meta",
-     "score": 1594.8,
-     "lo": 1563.0,
-     "hi": 1626.6,
-     "votes": 1285
+     "score": 1611.7,
+     "lo": 1588.4,
+     "hi": 1635.1,
+     "votes": 2524,
+     "d_rank": 0,
+     "d_score": 16.9
     },
     {
      "rank": 2,
      "model": "Gemini Omni 1.2 Flash",
      "org": "google",
-     "score": 1539.4,
-     "lo": 1530.5,
-     "hi": 1548.4,
-     "votes": 57301
+     "score": 1539.0,
+     "lo": 1530.3,
+     "hi": 1547.8,
+     "votes": 63147,
+     "d_rank": 0,
+     "d_score": -0.4
     },
     {
      "rank": 3,
      "model": "Gemini Omni 1.1 Flash",
      "org": "google",
-     "score": 1513.3,
-     "lo": 1497.9,
-     "hi": 1528.6,
-     "votes": 1787
+     "score": 1513.2,
+     "lo": 1497.8,
+     "hi": 1528.5,
+     "votes": 1787,
+     "d_rank": 0,
+     "d_score": -0.1
     },
     {
      "rank": 4,
      "model": "Gemini Omni Flash",
      "org": "google",
-     "score": 1511.3,
-     "lo": 1503.3,
-     "hi": 1519.4,
-     "votes": 66087
+     "score": 1511.1,
+     "lo": 1503.1,
+     "hi": 1519.2,
+     "votes": 66699,
+     "d_rank": 0,
+     "d_score": -0.2
     },
     {
      "rank": 5,
      "model": "kling-4.0-20261103",
      "org": "kling",
-     "score": 1507.2,
-     "lo": 1490.7,
-     "hi": 1523.6,
-     "votes": 1353
+     "score": 1506.6,
+     "lo": 1490.1,
+     "hi": 1523.0,
+     "votes": 1350,
+     "d_rank": 0,
+     "d_score": -0.6
     }
    ]
   }

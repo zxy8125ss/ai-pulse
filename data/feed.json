@@ -1,17 +1,47 @@
 {
- "generated_at": "2026-12-22T05:40:47+00:00",
+ "generated_at": "2026-12-23T00:55:08+00:00",
  "items": [
+  {
+   "src": "Codex",
+   "title": "Codex rust-v0.180.0",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "date": "2026-12-23 08:05"
+  },
+  {
+   "src": "OpenAI",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "date": "2026-12-23 03:00"
+  },
+  {
+   "src": "Claude Code",
+   "title": "Claude Code v2.1.356",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+   "date": "2026-12-23 02:45"
+  },
+  {
+   "src": "OpenAI",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "date": "2026-12-22 20:00"
+  },
+  {
+   "src": "Claude Code",
+   "title": "Claude Code v2.1.355",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+   "date": "2026-12-22 13:55"
+  },
+  {
+   "src": "OpenAI",
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "date": "2026-12-22 08:00"
+  },
   {
    "src": "Meta",
    "title": "Muse Network: Connect Your Muses and Get More Done Together",
    "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
    "date": "2026-12-22 04:20"
-  },
-  {
-   "src": "Claude Code",
-   "title": "Claude Code v2.1.354",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-   "date": "2026-12-22 03:35"
   },
   {
    "src": "Google",
@@ -38,18 +68,6 @@
    "date": "2026-12-21 13:44"
   },
   {
-   "src": "OpenAI",
-   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "date": "2026-12-21 08:00"
-  },
-  {
-   "src": "OpenAI",
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "date": "2026-12-21 08:00"
-  },
-  {
    "src": "Anthropic",
    "title": "Updating Claude’s constitution",
    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
@@ -66,30 +84,6 @@
    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
    "date": "2026-12-21 08:00"
-  },
-  {
-   "src": "Claude Code",
-   "title": "Claude Code v2.1.353",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
-   "date": "2026-12-19 04:34"
-  },
-  {
-   "src": "Meta",
-   "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-   "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
-   "date": "2026-12-19 04:00"
-  },
-  {
-   "src": "Google",
-   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "date": "2026-12-19 00:00"
-  },
-  {
-   "src": "OpenAI",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "date": "2026-12-18 19:30"
   }
  ],
  "failed": []
