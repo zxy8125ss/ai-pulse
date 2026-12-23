@@ -1,11 +1,17 @@
 {
- "generated_at": "2026-12-23T00:55:08+00:00",
+ "generated_at": "2026-12-23T04:53:37+00:00",
  "items": [
   {
+   "src": "Claude Code",
+   "title": "Claude Code v2.1.357",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+   "date": "2026-12-23 11:05"
+  },
+  {
    "src": "Codex",
-   "title": "Codex rust-v0.180.0",
+   "title": "Codex 0.180.0",
    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
-   "date": "2026-12-23 08:05"
+   "date": "2026-12-23 09:49"
   },
   {
    "src": "OpenAI",
@@ -24,12 +30,6 @@
    "title": "An update on OpenAI’s approach to safety cases",
    "url": "https://openai.com/index/openai-safety-cases-update",
    "date": "2026-12-22 20:00"
-  },
-  {
-   "src": "Claude Code",
-   "title": "Claude Code v2.1.355",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
-   "date": "2026-12-22 13:55"
   },
   {
    "src": "OpenAI",
