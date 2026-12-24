@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T04:53:37+00:00",
+ "generated_at": "2026-12-24T01:04:21+00:00",
  "items": [
   {
    "src": "Claude Code",
@@ -8,10 +8,10 @@
    "date": "2026-12-23 11:05"
   },
   {
-   "src": "Codex",
-   "title": "Codex 0.180.0",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
-   "date": "2026-12-23 09:49"
+   "src": "OpenAI",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "date": "2026-12-23 08:00"
   },
   {
    "src": "OpenAI",
@@ -60,12 +60,6 @@
    "title": "GPT-Ada helps physicists make progress on decades-old problems",
    "url": "https://openai.com/index/gpt-ada-physics",
    "date": "2026-12-21 14:00"
-  },
-  {
-   "src": "OpenAI",
-   "title": "The next generation of game development",
-   "url": "https://openai.com/index/next-generation-game-development",
-   "date": "2026-12-21 13:44"
   },
   {
    "src": "Anthropic",
