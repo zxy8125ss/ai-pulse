@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T04:46:00+00:00",
+ "generated_at": "2026-12-26T00:48:29+00:00",
  "items": [
   {
    "src": "Claude Code",
@@ -36,30 +36,6 @@
    "title": "An update on OpenAI’s approach to safety cases",
    "url": "https://openai.com/index/openai-safety-cases-update",
    "date": "2026-12-22 20:00"
-  },
-  {
-   "src": "OpenAI",
-   "title": "Opening an OpenAI Office in Canada",
-   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-   "date": "2026-12-22 08:00"
-  },
-  {
-   "src": "Meta",
-   "title": "Muse Network: Connect Your Muses and Get More Done Together",
-   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-   "date": "2026-12-22 04:20"
-  },
-  {
-   "src": "Google",
-   "title": "70 of our most helpful tips and prompts of 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-   "date": "2026-12-22 00:00"
-  },
-  {
-   "src": "OpenAI",
-   "title": "Introducing OpenAI Voyager",
-   "url": "https://openai.com/index/voyager",
-   "date": "2026-12-21 22:00"
   }
  ],
  "failed": []
