@@ -1,17 +1,11 @@
 {
- "generated_at": "2026-12-27T00:15:26+00:00",
+ "generated_at": "2026-12-27T04:29:46+00:00",
  "items": [
   {
    "src": "Claude Code",
    "title": "Claude Code v2.1.358",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
    "date": "2026-12-24 11:55"
-  },
-  {
-   "src": "Claude Code",
-   "title": "Claude Code v2.1.357",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
-   "date": "2026-12-23 11:05"
   }
  ],
  "failed": []
