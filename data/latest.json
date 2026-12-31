@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T01:44:11+00:00",
+ "generated_at": "2026-12-31T01:29:45+00:00",
  "attribution": "LMArena Leaderboard Dataset (CC BY 4.0)",
  "arenas": [
   {
@@ -192,63 +192,62 @@
    "label": "网页开发",
    "config": "webdev",
    "category": "overall",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "prev_date": "2026-12-23",
    "rows": [
     {
      "rank": 1,
      "model": "GPT-6.3 Astra (Max)",
      "org": "openai",
-     "score": 1936.1,
-     "lo": 1918.1,
-     "hi": 1954.1,
-     "votes": 2265,
+     "score": 1932.9,
+     "lo": 1915.0,
+     "hi": 1950.8,
+     "votes": 2279,
      "d_rank": 0,
-     "d_score": -2.3
+     "d_score": -5.5
     },
     {
      "rank": 2,
-     "model": "Claude Opus 5.6 (High)",
+     "model": "Claude Opus 5.6 (Max)",
      "org": "anthropic",
-     "score": 1861.2,
-     "lo": 1843.8,
-     "hi": 1878.6,
-     "votes": 2070,
-     "d_rank": 0,
-     "d_score": 8.3
+     "score": 1913.8,
+     "lo": 1893.5,
+     "hi": 1934.1,
+     "votes": 1844,
+     "new": true
     },
     {
      "rank": 3,
-     "model": "Claude Opus 5.5 (Max)",
+     "model": "Claude Opus 5.6 (High)",
      "org": "anthropic",
-     "score": 1820.5,
-     "lo": 1811.3,
-     "hi": 1829.7,
-     "votes": 7073,
-     "d_rank": 0,
-     "d_score": 1.0
+     "score": 1862.2,
+     "lo": 1845.1,
+     "hi": 1879.3,
+     "votes": 2170,
+     "d_rank": -1,
+     "d_score": 9.3
     },
     {
      "rank": 4,
-     "model": "Claude Fable 5.2 (xHigh)",
+     "model": "Claude Opus 5.5 (Max)",
      "org": "anthropic",
-     "score": 1815.9,
-     "lo": 1804.5,
-     "hi": 1827.2,
-     "votes": 4026,
-     "d_rank": 0,
-     "d_score": 0.8
+     "score": 1820.8,
+     "lo": 1811.6,
+     "hi": 1830.0,
+     "votes": 7148,
+     "d_rank": -1,
+     "d_score": 1.3
     },
     {
      "rank": 5,
-     "model": "GPT-6.2 Astra (Max)",
-     "org": "openai",
-     "score": 1778.4,
-     "lo": 1768.0,
-     "hi": 1788.8,
-     "votes": 4558,
-     "d_rank": 1,
-     "d_score": -1.0
+     "model": "Claude Fable 5.2 (xHigh)",
+     "org": "anthropic",
+     "score": 1815.7,
+     "lo": 1804.4,
+     "hi": 1827.0,
+     "votes": 4090,
+     "d_rank": -1,
+     "d_score": 0.6
     }
    ]
   },
