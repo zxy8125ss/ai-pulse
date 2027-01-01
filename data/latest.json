@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T01:29:45+00:00",
+ "generated_at": "2027-01-01T01:45:02+00:00",
  "attribution": "LMArena Leaderboard Dataset (CC BY 4.0)",
  "arenas": [
   {
@@ -256,63 +256,63 @@
    "label": "图像生成",
    "config": "text_to_image",
    "category": "overall",
-   "date": "2026-12-16",
-   "prev_date": "2026-12-08",
+   "date": "2026-12-29",
+   "prev_date": "2026-12-16",
    "rows": [
     {
      "rank": 1,
      "model": "GPT-Image-2.5 Sunburst",
      "org": "openai",
-     "score": 1428.5,
-     "lo": 1424.2,
-     "hi": 1432.7,
-     "votes": 106442,
+     "score": 1429.0,
+     "lo": 1424.8,
+     "hi": 1433.2,
+     "votes": 115230,
      "d_rank": 0,
-     "d_score": -0.5
+     "d_score": 0.5
     },
     {
      "rank": 2,
      "model": "GPT-Image-2.6 Sunburst (Medium)",
      "org": "openai",
-     "score": 1415.4,
-     "lo": 1408.9,
-     "hi": 1421.8,
-     "votes": 27810,
+     "score": 1416.3,
+     "lo": 1409.7,
+     "hi": 1422.8,
+     "votes": 30255,
      "d_rank": 0,
-     "d_score": -0.1
+     "d_score": 0.9
     },
     {
      "rank": 3,
      "model": "GPT-Image-2.5 Flare",
      "org": "openai",
-     "score": 1399.2,
-     "lo": 1395.1,
-     "hi": 1403.4,
-     "votes": 105176,
+     "score": 1399.1,
+     "lo": 1395.0,
+     "hi": 1403.2,
+     "votes": 113898,
      "d_rank": 0,
-     "d_score": 0.4
+     "d_score": -0.1
     },
     {
      "rank": 4,
      "model": "GPT-Image-2 (Medium)",
      "org": "openai",
      "score": 1380.3,
-     "lo": 1376.7,
-     "hi": 1383.8,
-     "votes": 124549,
+     "lo": 1376.8,
+     "hi": 1383.9,
+     "votes": 125731,
      "d_rank": 0,
-     "d_score": -0.5
+     "d_score": 0.1
     },
     {
      "rank": 5,
-     "model": "MAI-Image-2.7",
-     "org": "microsoft-ai",
-     "score": 1377.5,
-     "lo": 1368.3,
-     "hi": 1386.8,
-     "votes": 6846,
-     "d_rank": 0,
-     "d_score": 0.5
+     "model": "GPT-Image-2.6 Flare (Medium)",
+     "org": "openai",
+     "score": 1376.2,
+     "lo": 1369.9,
+     "hi": 1382.5,
+     "votes": 30100,
+     "d_rank": 1,
+     "d_score": 0.4
     }
    ]
   },
